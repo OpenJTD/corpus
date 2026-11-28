@@ -10,3 +10,8 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 tools/verify.py
+      - name: Verify illustrative manifest records
+        run: |
+          python3 tools/verify.py --manifest examples/candidate/manifest.json
+          python3 tools/verify.py --manifest examples/sharing/public/manifest.json
+          python3 tools/verify.py --audience private --manifest examples/sharing/private/manifest.json

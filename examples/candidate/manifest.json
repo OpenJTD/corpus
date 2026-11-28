@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "id": "dbea6718-cd9e-4aef-b272-dea3ab46724b",
+      "kind": "native-document",
+      "provenance": {
+        "method": "Fictional example. A contributor reported the version without a save record.",
+        "authoring_version": "Ichitaro 2020"
+      },
+      "sharing": {
+        "distribution": "metadata-only",
+        "basis": "This fictional description is self-authored."
+      },
+      "field_status": {
+        "/provenance/authoring_version": "unverified",
+        "/provenance/creator": "unknown"
+      }
+    }
+  ]
+}

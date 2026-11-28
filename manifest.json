@@ -1,73 +1,81 @@
 {
-  "schema_version": 1,
   "items": [
     {
       "id": "marker-hello",
-      "filename": "marker-hello.bin",
-      "path": "samples/synthetic/marker-hello.bin",
-      "sha256": "3af1a19d8d7f4c5ed74386204d87bee956e9263420811c3e9139bacf9c42abe7",
-      "size_bytes": 22,
-      "source_url": "https://github.com/OpenJTD/rjtd/blob/d5c7f337e55ce4411bf4130a2352d0d3942bab87/rjtd/crates/rjtd-core/src/document_text.rs",
-      "creator": "KimEJ (Codex-assisted)",
-      "rights_holder": "KimEJ",
-      "license": "Apache-2.0",
-      "provenance": {
-        "created_on": "2026-10-05",
-        "method": "Generated from literal bytes and self-authored Hello/A/B strings; no external document bytes.",
-        "recipe": "SsmgV.01; 001f marker; UTF-16BE Hello plus LF."
-      },
-      "sharing_basis": "Self-authored synthetic validation input submitted under Apache-2.0.",
-      "distribution": "public",
-      "allowed_collaborators": [],
-      "derived_output_permission": "Public redistribution under Apache-2.0 for this self-authored fixture and its expected output.",
       "kind": "synthetic-stream",
       "native_authored": false,
       "features": [
         "UTF-16BE text",
         "marker recovery"
       ],
+      "file": {
+        "path": "samples/synthetic/marker-hello.bin",
+        "sha256": "3af1a19d8d7f4c5ed74386204d87bee956e9263420811c3e9139bacf9c42abe7",
+        "size_bytes": 22
+      },
+      "provenance": {
+        "method": "Generated from literal bytes and self-authored Hello/A/B strings; no external document bytes.",
+        "creator": "KimEJ (Codex-assisted)",
+        "source_url": "https://github.com/OpenJTD/rjtd/blob/d5c7f337e55ce4411bf4130a2352d0d3942bab87/rjtd/crates/rjtd-core/src/document_text.rs",
+        "created_on": "2026-10-05",
+        "recipe": "SsmgV.01; 001f marker; UTF-16BE Hello plus LF."
+      },
+      "sharing": {
+        "distribution": "public",
+        "basis": "Self-authored synthetic validation input submitted under Apache-2.0.",
+        "rights_holder": "KimEJ",
+        "license": "Apache-2.0",
+        "derived_output_permission": "Public redistribution under Apache-2.0 for this self-authored fixture and its expected output."
+      },
       "expected_observations": "expected/marker-hello.json"
     },
     {
       "id": "named-segment-style-tail",
-      "filename": "named-segment-style-tail.bin",
-      "path": "samples/synthetic/named-segment-style-tail.bin",
-      "sha256": "e4cd90918bca5d75f198d7bcda476a677a5bf2f39e4dad3934199a379de2d311",
-      "size_bytes": 40,
-      "source_url": "https://github.com/OpenJTD/rjtd/blob/d5c7f337e55ce4411bf4130a2352d0d3942bab87/rjtd/crates/rjtd-core/src/document_text.rs",
-      "creator": "KimEJ (Codex-assisted)",
-      "rights_holder": "KimEJ",
-      "license": "Apache-2.0",
-      "provenance": {
-        "created_on": "2026-10-05",
-        "method": "Generated from literal bytes and self-authored Hello/A/B strings; no external document bytes.",
-        "recipe": "Named TextV.01 with declared content of 2 UTF-16 units (001f 0041); trailing 001f 0042 is outside the content boundary."
-      },
-      "sharing_basis": "Self-authored synthetic validation input submitted under Apache-2.0.",
-      "distribution": "public",
-      "allowed_collaborators": [],
-      "derived_output_permission": "Public redistribution under Apache-2.0 for this self-authored fixture and its expected output.",
       "kind": "synthetic-stream",
       "native_authored": false,
       "features": [
         "UTF-16BE text",
         "declared text boundary"
       ],
+      "file": {
+        "path": "samples/synthetic/named-segment-style-tail.bin",
+        "sha256": "e4cd90918bca5d75f198d7bcda476a677a5bf2f39e4dad3934199a379de2d311",
+        "size_bytes": 40
+      },
+      "provenance": {
+        "method": "Generated from literal bytes and self-authored Hello/A/B strings; no external document bytes.",
+        "creator": "KimEJ (Codex-assisted)",
+        "source_url": "https://github.com/OpenJTD/rjtd/blob/d5c7f337e55ce4411bf4130a2352d0d3942bab87/rjtd/crates/rjtd-core/src/document_text.rs",
+        "created_on": "2026-10-05",
+        "recipe": "Named TextV.01 with declared content of 2 UTF-16 units (001f 0041); trailing 001f 0042 is outside the content boundary."
+      },
+      "sharing": {
+        "distribution": "public",
+        "basis": "Self-authored synthetic validation input submitted under Apache-2.0.",
+        "rights_holder": "KimEJ",
+        "license": "Apache-2.0",
+        "derived_output_permission": "Public redistribution under Apache-2.0 for this self-authored fixture and its expected output."
+      },
       "expected_observations": "expected/named-segment-style-tail.json"
     },
     {
       "id": "rb15-fit-plain",
-      "filename": "rb15-fit-plain.jtd",
-      "path": "samples/native/rb15-fit-plain.jtd",
-      "sha256": "df6e322aa3c4128815c1c06a6f79d8b026bb97a1f7bd29f9cd92acd6f1993786",
-      "size_bytes": 19456,
-      "source_url": null,
-      "creator": "SH1R4S4G1 (Claude-assisted)",
-      "rights_holder": "SH1R4S4G1",
-      "license": "Apache-2.0",
+      "kind": "native-document",
+      "native_authored": true,
+      "features": [
+        "UTF-16BE text",
+        "document settings left as Ichitaro's new document (the generator's styleSource \"new-document\")",
+        "no ruby (control)"
+      ],
+      "file": {
+        "path": "samples/native/rb15-fit-plain.jtd",
+        "sha256": "df6e322aa3c4128815c1c06a6f79d8b026bb97a1f7bd29f9cd92acd6f1993786",
+        "size_bytes": 19456
+      },
       "provenance": {
-        "created_on": "2026-10-16",
         "method": "Generated on Windows by Ichitaro 2026 (taro36.exe, file version 1.0, SHA-256 dc89fd38216deb34f5f458e1649f11623e7e3691d19b1f128d16742f2b13e90c) driven through its macro interface by the contributor's sample generator openjtd-specimens (https://github.com/SH1R4S4G1/openjtd-specimens), pre-release build 0.15.1 (development commit 1c78465ec9adefc7c85fbf496a8357c080bdc511, not in the public repository, whose history starts at 0.21.1) from Sample Catalog openjtd-ruby-r15 (SHA-256 042065e144ae6b0f102718d7331000c867a27c6f282251275fe23467fdcd2d4a); no manual editing. The generator's check for this sample kind passed before saving and after reopening (reasonCode VERIFIED: the body read back as one paragraph, and for ruby every body character's captured attributes and ruby getters; not a check of every stored value). The generator is public; the three samples are published as samples/native/rb15.catalog.json, which validates against release 0.22.1 (tag v0.22.1, Node.js 22, checked on macOS); the files have not been regenerated with the public release, and a rerun by the contributor would not be an independent reproduction.",
+        "creator": "SH1R4S4G1 (Claude-assisted)",
+        "created_on": "2026-10-16",
         "recipe": {
           "catalog_id": "openjtd-ruby-r15",
           "sample_id": "rb15-fit-plain",
@@ -81,19 +89,16 @@
           "note": "document is the catalog sample the generator executed: the body text, the ruby annotation (0-based, end-exclusive UTF-16 offsets) and styleSource \"new-document\". catalog_file holds the three published samples with the same id, feature, expected and document as the recorded 18-sample catalog (whose SHA-256 is in method); their title and purpose are rewritten for publication, so the two files differ in SHA-256"
         },
         "changed_variable": "none: the control of this set (no ruby)",
-        "notes": "The summary streams (/\\x05SummaryInformation, /\\x04JSRV_SummaryInformation) are as Ichitaro saved them: author fields \"user\", the company field (会社名) \"UNITCOM PC\", save times, and as template path the generator's working copy of the new document it opened (...\\runs\\<run id>\\samples\\baseline\\document.jtd). In an earlier run (generator 0.12.0, 2026-10-15) with the same body and ruby operation but explicit document settings instead of the new-document settings, /DocumentText was byte-identical to this file's; that run is not included."
+        "notes": "The summary streams (/\\x05SummaryInformation, /\\x04JSRV_SummaryInformation) are as Ichitaro saved them: author fields \"user\", the company field (会社名) \"UNITCOM PC\", save times, and as template path the generator's working copy of the new document it opened (...\\runs\\<run id>\\samples\\baseline\\document.jtd). In an earlier run (generator 0.12.0, 2026-10-15) with the same body and ruby operation but explicit document settings instead of the new-document settings, /DocumentText was byte-identical to this file's; that run is not included.",
+        "authoring_version": "Ichitaro 2026"
       },
-      "sharing_basis": "Self-authored native document: the contributor (with Claude's assistance) wrote the body text and the requested settings for this experiment and generated the file with their own licensed Ichitaro installation; no third-party text or images. The container structure (style, template and macro streams, the product string) is what Ichitaro writes when it saves a document. The reference PDF is Ichitaro's output and contains a glyph subset of a third party's font (see reference_pdf).",
-      "distribution": "public",
-      "allowed_collaborators": [],
-      "derived_output_permission": "Public redistribution under Apache-2.0 for this document, its expected output, the published Sample Catalog (recipe.catalog_file) and its reference PDF, except the font subset embedded in the PDF (YuMincho-Regular Version 1.92: Microsoft supplied font, © 2019 JIYUKOBO Ltd.; embedded by Ichitaro as a subset under its editable embedding permission (fsType 0x0008), as its licence text permits). That glyph subset stays under its provider's terms and Apache-2.0 does not extend to it; no complete or installable font is distributed.",
-      "kind": "native-document",
-      "native_authored": true,
-      "features": [
-        "UTF-16BE text",
-        "document settings left as Ichitaro's new document (the generator's styleSource \"new-document\")",
-        "no ruby (control)"
-      ],
+      "sharing": {
+        "distribution": "public",
+        "basis": "Self-authored native document: the contributor (with Claude's assistance) wrote the body text and the requested settings for this experiment and generated the file with their own licensed Ichitaro installation; no third-party text or images. The container structure (style, template and macro streams, the product string) is what Ichitaro writes when it saves a document. The reference PDF is Ichitaro's output and contains a glyph subset of a third party's font (see reference_pdf).",
+        "rights_holder": "SH1R4S4G1",
+        "license": "Apache-2.0",
+        "derived_output_permission": "Public redistribution under Apache-2.0 for this document, its expected output, the published Sample Catalog (recipe.catalog_file) and its reference PDF, except the font subset embedded in the PDF (YuMincho-Regular Version 1.92: Microsoft supplied font, © 2019 JIYUKOBO Ltd.; embedded by Ichitaro as a subset under its editable embedding permission (fsType 0x0008), as its licence text permits). That glyph subset stays under its provider's terms and Apache-2.0 does not extend to it; no complete or installable font is distributed."
+      },
       "expected_observations": "expected/rb15-fit-plain.json",
       "reference_pdf": {
         "path": "samples/native/rb15-fit-plain.pdf",
@@ -121,17 +126,23 @@
     },
     {
       "id": "rb15-half",
-      "filename": "rb15-half.jtd",
-      "path": "samples/native/rb15-half.jtd",
-      "sha256": "c81ce81d756bd645c9c989c609782891961106c021ddb9266a016ca45da733d0",
-      "size_bytes": 19456,
-      "source_url": null,
-      "creator": "SH1R4S4G1 (Claude-assisted)",
-      "rights_holder": "SH1R4S4G1",
-      "license": "Apache-2.0",
+      "kind": "native-document",
+      "native_authored": true,
+      "features": [
+        "UTF-16BE text",
+        "document settings left as Ichitaro's new document (the generator's styleSource \"new-document\")",
+        "ruby on 2 base characters, reading of 5 characters",
+        "ruby requested with the generator's defaults (no size, alignment, position or distance given)"
+      ],
+      "file": {
+        "path": "samples/native/rb15-half.jtd",
+        "sha256": "c81ce81d756bd645c9c989c609782891961106c021ddb9266a016ca45da733d0",
+        "size_bytes": 19456
+      },
       "provenance": {
-        "created_on": "2026-10-16",
         "method": "Generated on Windows by Ichitaro 2026 (taro36.exe, file version 1.0, SHA-256 dc89fd38216deb34f5f458e1649f11623e7e3691d19b1f128d16742f2b13e90c) driven through its macro interface by the contributor's sample generator openjtd-specimens (https://github.com/SH1R4S4G1/openjtd-specimens), pre-release build 0.15.1 (development commit 1c78465ec9adefc7c85fbf496a8357c080bdc511, not in the public repository, whose history starts at 0.21.1) from Sample Catalog openjtd-ruby-r15 (SHA-256 042065e144ae6b0f102718d7331000c867a27c6f282251275fe23467fdcd2d4a); no manual editing. The generator's check for this sample kind passed before saving and after reopening (reasonCode VERIFIED: the body read back as one paragraph, and for ruby every body character's captured attributes and ruby getters; not a check of every stored value). The generator is public; the three samples are published as samples/native/rb15.catalog.json, which validates against release 0.22.1 (tag v0.22.1, Node.js 22, checked on macOS); the files have not been regenerated with the public release, and a rerun by the contributor would not be an independent reproduction.",
+        "creator": "SH1R4S4G1 (Claude-assisted)",
+        "created_on": "2026-10-16",
         "recipe": {
           "catalog_id": "openjtd-ruby-r15",
           "sample_id": "rb15-half",
@@ -158,20 +169,16 @@
           "note": "document is the catalog sample the generator executed: the body text, the ruby annotation (0-based, end-exclusive UTF-16 offsets) and styleSource \"new-document\". catalog_file holds the three published samples with the same id, feature, expected and document as the recorded 18-sample catalog (whose SHA-256 is in method); their title and purpose are rewritten for publication, so the two files differ in SHA-256"
         },
         "changed_variable": "one ruby annotation on the 2 characters at 0-based offsets [37, 39) of the body (漢字), reading よみがなを (5 characters); the recipe is otherwise that of rb15-fit-plain",
-        "notes": "The summary streams (/\\x05SummaryInformation, /\\x04JSRV_SummaryInformation) are as Ichitaro saved them: author fields \"user\", the company field (会社名) \"UNITCOM PC\", save times, and as template path the generator's working copy of the new document it opened (...\\runs\\<run id>\\samples\\baseline\\document.jtd). In an earlier run (generator 0.12.0, 2026-10-15) with the same body and ruby operation but explicit document settings instead of the new-document settings, /DocumentText was byte-identical to this file's; that run is not included."
+        "notes": "The summary streams (/\\x05SummaryInformation, /\\x04JSRV_SummaryInformation) are as Ichitaro saved them: author fields \"user\", the company field (会社名) \"UNITCOM PC\", save times, and as template path the generator's working copy of the new document it opened (...\\runs\\<run id>\\samples\\baseline\\document.jtd). In an earlier run (generator 0.12.0, 2026-10-15) with the same body and ruby operation but explicit document settings instead of the new-document settings, /DocumentText was byte-identical to this file's; that run is not included.",
+        "authoring_version": "Ichitaro 2026"
       },
-      "sharing_basis": "Self-authored native document: the contributor (with Claude's assistance) wrote the body text and the requested settings for this experiment and generated the file with their own licensed Ichitaro installation; no third-party text or images. The container structure (style, template and macro streams, the product string) is what Ichitaro writes when it saves a document. The reference PDF is Ichitaro's output and contains a glyph subset of a third party's font (see reference_pdf).",
-      "distribution": "public",
-      "allowed_collaborators": [],
-      "derived_output_permission": "Public redistribution under Apache-2.0 for this document, its expected output, the published Sample Catalog (recipe.catalog_file) and its reference PDF, except the font subset embedded in the PDF (YuMincho-Regular Version 1.92: Microsoft supplied font, © 2019 JIYUKOBO Ltd.; embedded by Ichitaro as a subset under its editable embedding permission (fsType 0x0008), as its licence text permits). That glyph subset stays under its provider's terms and Apache-2.0 does not extend to it; no complete or installable font is distributed.",
-      "kind": "native-document",
-      "native_authored": true,
-      "features": [
-        "UTF-16BE text",
-        "document settings left as Ichitaro's new document (the generator's styleSource \"new-document\")",
-        "ruby on 2 base characters, reading of 5 characters",
-        "ruby requested with the generator's defaults (no size, alignment, position or distance given)"
-      ],
+      "sharing": {
+        "distribution": "public",
+        "basis": "Self-authored native document: the contributor (with Claude's assistance) wrote the body text and the requested settings for this experiment and generated the file with their own licensed Ichitaro installation; no third-party text or images. The container structure (style, template and macro streams, the product string) is what Ichitaro writes when it saves a document. The reference PDF is Ichitaro's output and contains a glyph subset of a third party's font (see reference_pdf).",
+        "rights_holder": "SH1R4S4G1",
+        "license": "Apache-2.0",
+        "derived_output_permission": "Public redistribution under Apache-2.0 for this document, its expected output, the published Sample Catalog (recipe.catalog_file) and its reference PDF, except the font subset embedded in the PDF (YuMincho-Regular Version 1.92: Microsoft supplied font, © 2019 JIYUKOBO Ltd.; embedded by Ichitaro as a subset under its editable embedding permission (fsType 0x0008), as its licence text permits). That glyph subset stays under its provider's terms and Apache-2.0 does not extend to it; no complete or installable font is distributed."
+      },
       "expected_observations": "expected/rb15-half.json",
       "reference_pdf": {
         "path": "samples/native/rb15-half.pdf",
@@ -199,17 +206,23 @@
     },
     {
       "id": "rb15-over",
-      "filename": "rb15-over.jtd",
-      "path": "samples/native/rb15-over.jtd",
-      "sha256": "6c671d88b9ba0f714e05ffd5dfb00e86da9eb5aa2f8f2a83829ae20e71935fc9",
-      "size_bytes": 19456,
-      "source_url": null,
-      "creator": "SH1R4S4G1 (Claude-assisted)",
-      "rights_holder": "SH1R4S4G1",
-      "license": "Apache-2.0",
+      "kind": "native-document",
+      "native_authored": true,
+      "features": [
+        "UTF-16BE text",
+        "document settings left as Ichitaro's new document (the generator's styleSource \"new-document\")",
+        "ruby on 2 base characters, reading of 7 characters",
+        "ruby requested with the generator's defaults (no size, alignment, position or distance given)"
+      ],
+      "file": {
+        "path": "samples/native/rb15-over.jtd",
+        "sha256": "6c671d88b9ba0f714e05ffd5dfb00e86da9eb5aa2f8f2a83829ae20e71935fc9",
+        "size_bytes": 19456
+      },
       "provenance": {
-        "created_on": "2026-10-16",
         "method": "Generated on Windows by Ichitaro 2026 (taro36.exe, file version 1.0, SHA-256 dc89fd38216deb34f5f458e1649f11623e7e3691d19b1f128d16742f2b13e90c) driven through its macro interface by the contributor's sample generator openjtd-specimens (https://github.com/SH1R4S4G1/openjtd-specimens), pre-release build 0.15.1 (development commit 1c78465ec9adefc7c85fbf496a8357c080bdc511, not in the public repository, whose history starts at 0.21.1) from Sample Catalog openjtd-ruby-r15 (SHA-256 042065e144ae6b0f102718d7331000c867a27c6f282251275fe23467fdcd2d4a); no manual editing. The generator's check for this sample kind passed before saving and after reopening (reasonCode VERIFIED: the body read back as one paragraph, and for ruby every body character's captured attributes and ruby getters; not a check of every stored value). The generator is public; the three samples are published as samples/native/rb15.catalog.json, which validates against release 0.22.1 (tag v0.22.1, Node.js 22, checked on macOS); the files have not been regenerated with the public release, and a rerun by the contributor would not be an independent reproduction.",
+        "creator": "SH1R4S4G1 (Claude-assisted)",
+        "created_on": "2026-10-16",
         "recipe": {
           "catalog_id": "openjtd-ruby-r15",
           "sample_id": "rb15-over",
@@ -236,20 +249,16 @@
           "note": "document is the catalog sample the generator executed: the body text, the ruby annotation (0-based, end-exclusive UTF-16 offsets) and styleSource \"new-document\". catalog_file holds the three published samples with the same id, feature, expected and document as the recorded 18-sample catalog (whose SHA-256 is in method); their title and purpose are rewritten for publication, so the two files differ in SHA-256"
         },
         "changed_variable": "one ruby annotation on the 2 characters at 0-based offsets [37, 39) of the body (漢字), reading よみがなをなが (7 characters); the recipe is otherwise that of rb15-fit-plain",
-        "notes": "The summary streams (/\\x05SummaryInformation, /\\x04JSRV_SummaryInformation) are as Ichitaro saved them: author fields \"user\", the company field (会社名) \"UNITCOM PC\", save times, and as template path the generator's working copy of the new document it opened (...\\runs\\<run id>\\samples\\baseline\\document.jtd). In an earlier run (generator 0.12.0, 2026-10-15) with the same body and ruby operation but explicit document settings instead of the new-document settings, /DocumentText was byte-identical to this file's; that run is not included."
+        "notes": "The summary streams (/\\x05SummaryInformation, /\\x04JSRV_SummaryInformation) are as Ichitaro saved them: author fields \"user\", the company field (会社名) \"UNITCOM PC\", save times, and as template path the generator's working copy of the new document it opened (...\\runs\\<run id>\\samples\\baseline\\document.jtd). In an earlier run (generator 0.12.0, 2026-10-15) with the same body and ruby operation but explicit document settings instead of the new-document settings, /DocumentText was byte-identical to this file's; that run is not included.",
+        "authoring_version": "Ichitaro 2026"
       },
-      "sharing_basis": "Self-authored native document: the contributor (with Claude's assistance) wrote the body text and the requested settings for this experiment and generated the file with their own licensed Ichitaro installation; no third-party text or images. The container structure (style, template and macro streams, the product string) is what Ichitaro writes when it saves a document. The reference PDF is Ichitaro's output and contains a glyph subset of a third party's font (see reference_pdf).",
-      "distribution": "public",
-      "allowed_collaborators": [],
-      "derived_output_permission": "Public redistribution under Apache-2.0 for this document, its expected output, the published Sample Catalog (recipe.catalog_file) and its reference PDF, except the font subset embedded in the PDF (YuMincho-Regular Version 1.92: Microsoft supplied font, © 2019 JIYUKOBO Ltd.; embedded by Ichitaro as a subset under its editable embedding permission (fsType 0x0008), as its licence text permits). That glyph subset stays under its provider's terms and Apache-2.0 does not extend to it; no complete or installable font is distributed.",
-      "kind": "native-document",
-      "native_authored": true,
-      "features": [
-        "UTF-16BE text",
-        "document settings left as Ichitaro's new document (the generator's styleSource \"new-document\")",
-        "ruby on 2 base characters, reading of 7 characters",
-        "ruby requested with the generator's defaults (no size, alignment, position or distance given)"
-      ],
+      "sharing": {
+        "distribution": "public",
+        "basis": "Self-authored native document: the contributor (with Claude's assistance) wrote the body text and the requested settings for this experiment and generated the file with their own licensed Ichitaro installation; no third-party text or images. The container structure (style, template and macro streams, the product string) is what Ichitaro writes when it saves a document. The reference PDF is Ichitaro's output and contains a glyph subset of a third party's font (see reference_pdf).",
+        "rights_holder": "SH1R4S4G1",
+        "license": "Apache-2.0",
+        "derived_output_permission": "Public redistribution under Apache-2.0 for this document, its expected output, the published Sample Catalog (recipe.catalog_file) and its reference PDF, except the font subset embedded in the PDF (YuMincho-Regular Version 1.92: Microsoft supplied font, © 2019 JIYUKOBO Ltd.; embedded by Ichitaro as a subset under its editable embedding permission (fsType 0x0008), as its licence text permits). That glyph subset stays under its provider's terms and Apache-2.0 does not extend to it; no complete or installable font is distributed."
+      },
       "expected_observations": "expected/rb15-over.json",
       "reference_pdf": {
         "path": "samples/native/rb15-over.pdf",

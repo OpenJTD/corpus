@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "id": "ca14f887-814b-401a-9f2d-bd4360613751",
+      "kind": "synthetic-stream",
+      "file": {
+        "path": "samples/example-stream.bin",
+        "sha256": "16046b8634fdd0b5ec1870ec899735d75d38bfb56b3cb0f6c379c6372e9ba153",
+        "size_bytes": 14
+      },
+      "provenance": {
+        "method": "Self-authored synthetic bytes for a fictional collaborator record.",
+        "original_filename": "fictional-internal-original.bin"
+      },
+      "sharing": {
+        "distribution": "collaborators-only",
+        "allowed_collaborators": [
+          "example-reviewer"
+        ],
+        "basis": "The fictional owner permits sharing these bytes and metadata with the named collaborator."
+      }
+    }
+  ]
+}
