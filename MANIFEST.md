@@ -34,7 +34,22 @@ record only information that may be shared with its audience. Record the basis
 and scope of permission, including separate terms for derived outputs.
 A source URL or access to a file does not grant republication rights.
 
-## Field status examples
+## Field status
+
+Use a JSON Pointer relative to the record. The supported paths are listed in
+`STATUS_FIELDS` in [tools/records.py](tools/records.py). A known optional
+field can be absent even when its parent is absent, as in `/file/sha256` on
+a metadata-only record. For `features`, `sharing.allowed_collaborators`, and
+`reference_pdf.embedded_fonts`, an index must name an existing element.
+For example, `/features/0` can mark the first feature as unverified. Typos,
+out-of-range indices, and undeclared extension paths are rejected.
+
+When `add` reads a stored file, it rejects any supplied hash or size that
+differs from the computed value. On success it clears `unverified` only for
+`/file/sha256` and `/file/size_bytes`. Other statuses and metadata-only
+candidates are preserved. The `verify`, `get`, and `list` operations are read-only.
+
+### Examples
 
 - `unverified` accompanies a disclosed candidate value. The [candidate version
   example](examples/candidate/manifest.json) keeps the reported Ichitaro version

@@ -15,3 +15,5 @@ jobs:
           python3 tools/verify.py --manifest examples/candidate/manifest.json
           python3 tools/verify.py --manifest examples/sharing/public/manifest.json
           python3 tools/verify.py --audience private --manifest examples/sharing/private/manifest.json
+      - name: Test registration, verification, and validation selection
+        run: python3 tools/test_manifest.py

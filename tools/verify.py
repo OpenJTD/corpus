@@ -12,7 +12,7 @@ import json
 import struct
 from pathlib import Path
 
-from manifest import load_manifest, resolve_path, validate_manifest
+from records import load_manifest, resolve_path, validate_manifest
 
 FREE, END_OF_CHAIN = 0xFFFFFFFF, 0xFFFFFFFE
 
@@ -156,9 +156,7 @@ def verify_observations(item, data, expected):
                   f"text mismatch at offset {start}")
 
 
-def verify(manifest_path, *, public):
-    root = manifest_path.parent
-    manifest = load_manifest(manifest_path)
+def verify_manifest(manifest, root, *, public):
     validate_manifest(manifest, root, public=public)
     counts = {"synthetic-stream": 0, "native-document": 0, "metadata-only": 0, "pdf": 0}
     for item in manifest["items"]:
@@ -179,6 +177,11 @@ def verify(manifest_path, *, public):
             verify_catalog(root, item)
         except (ValueError, OSError, KeyError, TypeError, AssertionError, struct.error) as exc:
             raise ValueError(f"{item['id']}: {exc}") from exc
+    return counts
+
+
+def verify(manifest_path, *, public):
+    counts = verify_manifest(load_manifest(manifest_path), manifest_path.parent, public=public)
     print(f"Verified {counts['synthetic-stream']} synthetic stream fixtures, "
           f"{counts['native-document']} native documents, {counts['metadata-only']} metadata records, "
           f"and {counts['pdf']} reference PDFs. Engine validation is separate.")
