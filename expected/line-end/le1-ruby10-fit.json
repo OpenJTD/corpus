@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "input_id": "1de59b6d-70f3-4506-a40e-1cadadfa90d0",
+  "input_sha256": "e92dec4922445c0a6855cf4f3e87567dd4861bbc5470adbee896c4c625cc90ec",
+  "surface": "/DocumentText stream of the native JTD (CFB); byte ranges are relative to that stream",
+  "surface_stream": "/DocumentText",
+  "surface_sha256": "58eeb7e2291919750d064cd074fd52317f86f657ac8edcac142de3e179da59b8",
+  "producer": {
+    "implementation": "the contributor's reader of the stream bytes (see REPRODUCE.md); not an engine"
+  },
+  "evidence": "native authoring by Ichitaro 2026; the places and the bytes are read from the file, and the joined body is the text given to Ichitaro",
+  "body": {
+    "utf16_units": 242,
+    "utf16be_sha256": "f4493cad12df1c461611b39afa3e5d6ecbb892d41e4f1c67a880da6896be6345",
+    "readings": [
+      "かんじ"
+    ],
+    "part_units": [
+      281
+    ],
+    "note": "the text of all parts joined, with the bases and without the ruby records and readings"
+  },
+  "observations": [
+    {
+      "kind": "text",
+      "byte_start": 32,
+      "byte_end": 50,
+      "text": "第０１段あいうえお"
+    },
+    {
+      "kind": "inline",
+      "byte_start": 86,
+      "byte_end": 94,
+      "selector": "0x0001",
+      "text": "漢字"
+    },
+    {
+      "kind": "skipped-inline",
+      "byte_start": 114,
+      "byte_end": 124,
+      "selector": "0x0080",
+      "text": "かんじ"
+    },
+    {
+      "kind": "text",
+      "byte_start": 132,
+      "byte_end": 594,
+      "text": "くけこさしすせそたちつてとなにぬねのはひふへほ漢字むめも漢字よらりるれろわあいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみ\n第０２段あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわあいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみ\n第０３段あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわあいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみ"
+    }
+  ]
+}

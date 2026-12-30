@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "input_id": "962add08-2ecd-4926-bbaf-d3cc79032b3e",
+  "input_sha256": "5b6c9ae18d20f74bc4340ebd10d518b6d85306da75b945e9782c290a60fe5bba",
+  "surface": "/DocumentText stream of the native JTD (CFB); byte ranges are relative to that stream",
+  "surface_stream": "/DocumentText",
+  "surface_sha256": "c237fb5a7763581dcdc577d952f69cf89d72610ec2d18b4b192702d5c088a2b8",
+  "producer": {
+    "implementation": "the contributor's reader of the stream bytes (see REPRODUCE.md); not an engine"
+  },
+  "evidence": "native authoring by Ichitaro 2026; the places and the bytes are read from the file, and the joined body is the text given to Ichitaro",
+  "body": {
+    "utf16_units": 60000,
+    "utf16be_sha256": "a5f1a7a1c48d966565b355a9787e2936b29a2619d68347cf85711f3ac6cb98a9",
+    "readings": [],
+    "part_units": [
+      20000,
+      20000,
+      20000
+    ],
+    "note": "the text of all parts joined, with the bases and without the ruby records and readings"
+  },
+  "observations": [
+    {
+      "kind": "part-start",
+      "part": 1,
+      "part_units": 20000,
+      "byte_start": 20,
+      "byte_end": 52,
+      "raw": "7b2cff10ff10ff10ff116bb53002672c6587304c9577304f306a308b30683001"
+    },
+    {
+      "kind": "part-end",
+      "part": 1,
+      "part_units": 20000,
+      "byte_start": 39988,
+      "byte_end": 40020,
+      "raw": "306e65877ae030673059304c30019806756a306f6bb5843d30543068306b5909"
+    },
+    {
+      "kind": "part-start",
+      "part": 2,
+      "part_units": 20000,
+      "byte_start": 40212,
+      "byte_end": 40244,
+      "raw": "304830663042308a307e305930025ddd6cbf3044306e905330926b69304f3068"
+    },
+    {
+      "kind": "part-end",
+      "part": 2,
+      "part_units": 20000,
+      "byte_start": 80180,
+      "byte_end": 80212,
+      "raw": "3057305f3068304d306e5f6230928abf3079308b305f3081306b66f83044305f"
+    },
+    {
+      "kind": "part-start",
+      "part": 3,
+      "part_units": 20000,
+      "byte_start": 80404,
+      "byte_end": 80436,
+      "raw": "898b672c3067305930025206304b308c76ee306e524d30685f8c308d30673001"
+    },
+    {
+      "kind": "part-end",
+      "part": 3,
+      "part_units": 20000,
+      "byte_start": 120372,
+      "byte_end": 120404,
+      "raw": "3057306663839664309259cb308130663044307e3057305f300256f366f89928"
+    },
+    {
+      "kind": "index",
+      "byte_start": 120596,
+      "byte_end": 120636,
+      "raw": "514c5354562e30310000000300004e200000000100004e200000000200004e200000000300000002",
+      "note": "the block with ID 0"
+    }
+  ]
+}

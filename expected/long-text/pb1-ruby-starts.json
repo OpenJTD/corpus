@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "input_id": "3f872ced-d5c8-4b08-8c5b-fd918e743ad8",
+  "input_sha256": "846524be8b5fb976bdd46985a37e3aea1c7bb2200dcb0888d961be8cea7c54b2",
+  "surface": "/DocumentText stream of the native JTD (CFB); byte ranges are relative to that stream",
+  "surface_stream": "/DocumentText",
+  "surface_sha256": "f3ec33d5947099d053202d848004e4590d9f88c8454d94a4d7018999501ada1d",
+  "producer": {
+    "implementation": "the contributor's reader of the stream bytes (see REPRODUCE.md); not an engine"
+  },
+  "evidence": "native authoring by Ichitaro 2026; the places and the bytes are read from the file, and the joined body is the text given to Ichitaro",
+  "body": {
+    "utf16_units": 40000,
+    "utf16be_sha256": "59cffd223111c472603aeb5be06783ec3a9779265d47ec5de640474de13b08ec",
+    "readings": [
+      "とちゅうのよみ",
+      "とちゅうのよみ",
+      "とちゅうのよみ"
+    ],
+    "part_units": [
+      20064,
+      20065
+    ],
+    "note": "the text of all parts joined, with the bases and without the ruby records and readings"
+  },
+  "observations": [
+    {
+      "kind": "part-start",
+      "part": 1,
+      "part_units": 20064,
+      "byte_start": 20,
+      "byte_end": 52,
+      "raw": "7b2cff10ff10ff10ff116bb53002672c6587304c9577304f306a308b30683001"
+    },
+    {
+      "kind": "inline",
+      "byte_start": 2656,
+      "byte_end": 2672,
+      "selector": "0x0001",
+      "text": "が欠けていな"
+    },
+    {
+      "kind": "skipped-inline",
+      "byte_start": 2692,
+      "byte_end": 2710,
+      "selector": "0x0080",
+      "text": "とちゅうのよみ"
+    },
+    {
+      "kind": "part-end",
+      "part": 1,
+      "part_units": 20064,
+      "byte_start": 40116,
+      "byte_end": 40148,
+      "raw": "305930025ddd6cbf3044306e905330926b69304f306830016a4b306e54113053"
+    },
+    {
+      "kind": "part-start",
+      "part": 2,
+      "part_units": 20065,
+      "byte_start": 40212,
+      "byte_end": 40244,
+      "raw": "001c0000000c00000005000002050200000c00000000001f001c000100070000"
+    },
+    {
+      "kind": "inline",
+      "byte_start": 40248,
+      "byte_end": 40264,
+      "selector": "0x0001",
+      "text": "うに小さな工"
+    },
+    {
+      "kind": "skipped-inline",
+      "byte_start": 40284,
+      "byte_end": 40302,
+      "selector": "0x0080",
+      "text": "とちゅうのよみ"
+    },
+    {
+      "kind": "inline",
+      "byte_start": 74572,
+      "byte_end": 74588,
+      "selector": "0x0001",
+      "text": "どこが欠けた"
+    },
+    {
+      "kind": "skipped-inline",
+      "byte_start": 74608,
+      "byte_end": 74626,
+      "selector": "0x0080",
+      "text": "とちゅうのよみ"
+    },
+    {
+      "kind": "part-end",
+      "part": 2,
+      "part_units": 20065,
+      "byte_start": 80310,
+      "byte_end": 80342,
+      "raw": "3057305f3068304d306e5f6230928abf3079308b305f3081306b66f83044305f"
+    },
+    {
+      "kind": "index",
+      "byte_start": 80404,
+      "byte_end": 80436,
+      "raw": "514c5354562e30310000000200004e600000000100004e610000000200000001",
+      "note": "the block with ID 0"
+    }
+  ]
+}

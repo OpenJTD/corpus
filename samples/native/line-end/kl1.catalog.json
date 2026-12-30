@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "openjtd-kinsoku-40-r1",
+  "samples": [
+    {
+      "id": "kl1-plain",
+      "title": "40 字の行の終わりと約物",
+      "purpose": "1 行 40 字の段落で、行の境目に来る約物、または体裁の設定だけを変えて、折り返しの位置を比べる。",
+      "feature": "plain-text",
+      "testIntent": "comparison",
+      "tags": [
+        "line-end",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "documentStyle.source",
+          "value": "new-document"
+        },
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 41
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああああああああああああああああああああああい",
+        "styleSource": "new-document"
+      }
+    },
+    {
+      "id": "kl1-period",
+      "title": "40 字の行の終わりと約物",
+      "purpose": "1 行 40 字の段落で、行の境目に来る約物、または体裁の設定だけを変えて、折り返しの位置を比べる。",
+      "feature": "plain-text",
+      "testIntent": "comparison",
+      "tags": [
+        "line-end",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "documentStyle.source",
+          "value": "new-document"
+        },
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああああああああああああああああああああああ。い",
+        "styleSource": "new-document"
+      }
+    },
+    {
+      "id": "kl1-comma",
+      "title": "40 字の行の終わりと約物",
+      "purpose": "1 行 40 字の段落で、行の境目に来る約物、または体裁の設定だけを変えて、折り返しの位置を比べる。",
+      "feature": "plain-text",
+      "testIntent": "comparison",
+      "tags": [
+        "line-end",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "documentStyle.source",
+          "value": "new-document"
+        },
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああああああああああああああああああああああ、い",
+        "styleSource": "new-document"
+      }
+    },
+    {
+      "id": "kl1-close",
+      "title": "40 字の行の終わりと約物",
+      "purpose": "1 行 40 字の段落で、行の境目に来る約物、または体裁の設定だけを変えて、折り返しの位置を比べる。",
+      "feature": "plain-text",
+      "testIntent": "comparison",
+      "tags": [
+        "line-end",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "documentStyle.source",
+          "value": "new-document"
+        },
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああああああああああああああああああああああ」い",
+        "styleSource": "new-document"
+      }
+    },
+    {
+      "id": "kl1-open",
+      "title": "40 字の行の終わりと約物",
+      "purpose": "1 行 40 字の段落で、行の境目に来る約物、または体裁の設定だけを変えて、折り返しの位置を比べる。",
+      "feature": "plain-text",
+      "testIntent": "comparison",
+      "tags": [
+        "line-end",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "documentStyle.source",
+          "value": "new-document"
+        },
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "あああああああああああああああああああああああああああああああああああああああ「い」",
+        "styleSource": "new-document"
+      }
+    },
+    {
+      "id": "kl1-paren",
+      "title": "40 字の行の終わりと約物",
+      "purpose": "1 行 40 字の段落で、行の境目に来る約物、または体裁の設定だけを変えて、折り返しの位置を比べる。",
+      "feature": "plain-text",
+      "testIntent": "comparison",
+      "tags": [
+        "line-end",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "documentStyle.source",
+          "value": "new-document"
+        },
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "あああああああああああああああああああああああああああああああああああああああ（い）",
+        "styleSource": "new-document"
+      }
+    },
+    {
+      "id": "kl1-inner",
+      "title": "40 字の行の終わりと約物",
+      "purpose": "1 行 40 字の段落で、行の境目に来る約物、または体裁の設定だけを変えて、折り返しの位置を比べる。",
+      "feature": "plain-text",
+      "testIntent": "comparison",
+      "tags": [
+        "line-end",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        }
+      }
+    },
+    {
+      "id": "kl1-inner-no-push-in",
+      "title": "40 字の行の終わりと約物",
+      "purpose": "1 行 40 字の段落で、行の境目に来る約物、または体裁の設定だけを変えて、折り返しの位置を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "line-end",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.pushIn",
+          "value": false
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "pushIn": false
+        }
+      }
+    },
+    {
+      "id": "kl1-inner-hanging",
+      "title": "40 字の行の終わりと約物",
+      "purpose": "1 行 40 字の段落で、行の境目に来る約物、または体裁の設定だけを変えて、折り返しの位置を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "line-end",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.pushIn",
+          "value": false
+        },
+        {
+          "property": "typesetting.hanging",
+          "value": true
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "pushIn": false,
+          "hanging": true
+        }
+      }
+    },
+    {
+      "id": "kl1-inner-no-kinsoku",
+      "title": "40 字の行の終わりと約物",
+      "purpose": "1 行 40 字の段落で、行の境目に来る約物、または体裁の設定だけを変えて、折り返しの位置を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "line-end",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.kinsoku",
+          "value": false
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "kinsoku": false
+        }
+      }
+    }
+  ]
+}
