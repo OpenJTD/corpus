@@ -29,3 +29,35 @@ subset embedded in the PDFs, which stays under its provider's terms. Their
 expected observations are rjtd text-map spans of `/DocumentText`; see
 [REPRODUCE.md](REPRODUCE.md).
 <!-- native-documents: end -->
+
+## Manifest tools
+
+Run from the corpus checkout:
+
+```sh
+python3 tools/manifest.py get rb15-half
+python3 tools/manifest.py list --for-validation
+python3 tools/verify.py
+```
+
+To register a material, prepare a JSON object with its `kind`, `provenance`,
+`sharing`, and other applicable fields. Include `file.path` for a stored
+file. Run `python3 tools/manifest.py add /path/to/record.json` (or use `-`
+to read the record from stdin). The command assigns a UUIDv4 and computes
+the stored file's hash and size. Before replacing the manifest, it runs the
+same integrity checks as `verify.py` on all records, including any referenced
+PDFs, catalogs, and observations. A failed check leaves the manifest unchanged.
+When working with a private corpus, pass `--audience private` before the subcommand.
+
+For a new material, omit `expected_observations` during registration. Use the
+returned ID as `input_id` in the observations JSON, add its relative path to
+the registered record, then run `python3 tools/verify.py` before committing.
+
+Projects can pin a corpus commit and read `list --for-validation` as JSON in
+their CI. The command selects records with a stored input and expected
+observations whose file and observation references are not marked unverified.
+Use `list` to see all records. Resolve the selected paths from the pinned
+corpus directory and run the project's own parser comparison. Report missing
+or unsupported inputs as unavailable. The corpus workflows check fixture integrity.
+
+See [the manifest format and examples](MANIFEST.md).

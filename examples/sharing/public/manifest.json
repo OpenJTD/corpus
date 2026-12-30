@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": "ca14f887-814b-401a-9f2d-bd4360613751",
+      "kind": "synthetic-stream",
+      "provenance": {
+        "method": "Fictional sharing example for a synthetic stream."
+      },
+      "sharing": {
+        "distribution": "metadata-only",
+        "basis": "The fictional terms permit public disclosure of this record and the withheld statuses."
+      },
+      "field_status": {
+        "/provenance/original_filename": "withheld",
+        "/file/sha256": "withheld"
+      }
+    }
+  ]
+}
