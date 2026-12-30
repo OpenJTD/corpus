@@ -1,5 +1,6 @@
 """Exercise registration and verification through their public commands."""
 
+import hashlib
 import json
 import subprocess
 import sys
@@ -61,6 +62,37 @@ class RegistrationTests(unittest.TestCase):
         (self.root / "catalog.json").write_text("{}", encoding="utf-8")
         self.record["provenance"]["recipe"] = {"catalog_file": "catalog.json"}
         self.reject("catalog_file_sha256")
+
+    def test_catalog_document_is_optional(self):
+        def recipe(*sample_ids, **fields):
+            catalog = {"id": "catalog", "samples": [
+                {"id": sample_id, "document": {"text": sample_id}} for sample_id in sample_ids]}
+            data = json.dumps(catalog).encode("utf-8")
+            (self.root / "catalog.json").write_bytes(data)
+            self.record["provenance"]["recipe"] = {
+                "catalog_file": "catalog.json", "catalog_file_sha256": hashlib.sha256(data).hexdigest(),
+                "catalog_id": "catalog", "sample_id": "A", **fields}
+
+        recipe("A", catalog_file_sha256="0" * 64)
+        self.reject("Sample Catalog SHA-256 mismatch")
+        recipe("A", catalog_id="other")
+        self.reject("Sample Catalog ID mismatch")
+        recipe("B")
+        self.reject("sample_id")
+        recipe("A", "A")
+        self.reject("sample_id")
+        for document in ({"text": "B"}, None):
+            with self.subTest(document=document):
+                recipe("A", "B", document=document)
+                self.reject("document mismatch")
+        recipe("A", "B")
+        self.assertNotIn("document", self.add()["provenance"]["recipe"])
+        recipe("A", "B", document={"text": "A"})
+        (self.root / "second.bin").write_bytes(b"\x00B")
+        self.record["file"]["path"] = "second.bin"
+        self.add()
+        result = self.command("verify.py")
+        self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_invalid_field_status_paths(self):
         for path in ("/provenance/creatr", "/file/sha265", "/features/1", "/features/01",
