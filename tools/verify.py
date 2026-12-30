@@ -118,8 +118,9 @@ def verify_catalog(root, item):
     catalog = json.loads(catalog_bytes)
     check(catalog["id"] == recipe["catalog_id"], "Sample Catalog ID mismatch")
     samples = [s for s in catalog["samples"] if s["id"] == recipe["sample_id"]]
-    check(len(samples) == 1 and samples[0]["document"] == recipe["document"],
-          "Sample Catalog document mismatch")
+    check(len(samples) == 1, "Sample Catalog must contain sample_id exactly once")
+    if "document" in recipe:
+        check(samples[0]["document"] == recipe["document"], "Sample Catalog document mismatch")
 
 
 def load_expected(root, item):

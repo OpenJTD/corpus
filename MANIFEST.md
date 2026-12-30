@@ -34,6 +34,18 @@ record only information that may be shared with its audience. Record the basis
 and scope of permission, including separate terms for derived outputs.
 A source URL or access to a file does not grant republication rights.
 
+## Sample Catalog recipes
+
+A `provenance.recipe` with a `catalog_file` also needs `catalog_file_sha256`,
+`catalog_id`, and `sample_id`. The verifier checks the hash and ID of the
+Catalog, and that exactly one sample in it has that `sample_id`.
+
+`document` is optional. It is a copy of the `document` of that sample, and the
+verifier compares the two when it is present. Omit it for long texts, so that
+the manifest does not repeat them. Without it, the verifier cannot detect a
+`sample_id` that points to the wrong sample in the same Catalog, so check the
+ID against the Catalog before registering the record.
+
 ## Field status
 
 Use a JSON Pointer relative to the record. The supported paths are listed in
