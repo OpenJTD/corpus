@@ -273,9 +273,12 @@ replacement).
 The numbers of pages and lines above are read from the PDFs. They are not in the
 expected files.
 
-`manifest.json` does not repeat the text of the 14 generated long documents. Their
-`recipe` names the Catalog with `catalog_path` and `catalog_sha256`, which
-`verify.py` does not check; the short ones use `catalog_file` as usual.
+`manifest.json` does not repeat the text of the 14 generated long documents: their
+`recipe` has a `catalog_file`, like that of the short ones, but no `document`.
+For these 14, `verify.py` checks the Catalog and that it contains the sample, but
+it cannot detect a `sample_id` that points to another sample of the same Catalog.
+The text and the places of the ruby annotations in each of them were therefore
+compared with its sample separately, and they are the same.
 The Catalog that was run for `lb1-*` has five samples. `lb1.catalog.json` holds only
 the three that are published here, so its SHA-256 differs from the one in
 `provenance.method`. The other five Catalogs are the files that were run.

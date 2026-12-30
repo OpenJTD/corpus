@@ -305,9 +305,9 @@
         "recipe": {
           "catalog_id": "openjtd-large-text-r1",
           "sample_id": "lb1-n32767",
-          "catalog_path": "samples/native/long-text/lb1.catalog.json",
-          "catalog_sha256": "ceb75cc673c19c1ceecd40550b9f8ebd578f9e5ba830bb2f20102c7faf5d32c7",
-          "note": "The document is not repeated here because its text is long. catalog_path holds 3 of the 5 samples of the Catalog named in method, unchanged."
+          "catalog_file": "samples/native/long-text/lb1.catalog.json",
+          "catalog_file_sha256": "ceb75cc673c19c1ceecd40550b9f8ebd578f9e5ba830bb2f20102c7faf5d32c7",
+          "note": "The document is not repeated here because its text is long. catalog_file holds 3 of the 5 samples of the Catalog named in method, unchanged."
         },
         "changed_variable": "the length of the text; it is the beginning of the text of lb1-n60000",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -366,9 +366,9 @@
         "recipe": {
           "catalog_id": "openjtd-large-text-r1",
           "sample_id": "lb1-n32768",
-          "catalog_path": "samples/native/long-text/lb1.catalog.json",
-          "catalog_sha256": "ceb75cc673c19c1ceecd40550b9f8ebd578f9e5ba830bb2f20102c7faf5d32c7",
-          "note": "The document is not repeated here because its text is long. catalog_path holds 3 of the 5 samples of the Catalog named in method, unchanged."
+          "catalog_file": "samples/native/long-text/lb1.catalog.json",
+          "catalog_file_sha256": "ceb75cc673c19c1ceecd40550b9f8ebd578f9e5ba830bb2f20102c7faf5d32c7",
+          "note": "The document is not repeated here because its text is long. catalog_file holds 3 of the 5 samples of the Catalog named in method, unchanged."
         },
         "changed_variable": "the length of the text; it is the beginning of the text of lb1-n60000, except that the last character is 。",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -427,9 +427,9 @@
         "recipe": {
           "catalog_id": "openjtd-large-text-r1",
           "sample_id": "lb1-n60000",
-          "catalog_path": "samples/native/long-text/lb1.catalog.json",
-          "catalog_sha256": "ceb75cc673c19c1ceecd40550b9f8ebd578f9e5ba830bb2f20102c7faf5d32c7",
-          "note": "The document is not repeated here because its text is long. catalog_path holds 3 of the 5 samples of the Catalog named in method, unchanged."
+          "catalog_file": "samples/native/long-text/lb1.catalog.json",
+          "catalog_file_sha256": "ceb75cc673c19c1ceecd40550b9f8ebd578f9e5ba830bb2f20102c7faf5d32c7",
+          "note": "The document is not repeated here because its text is long. catalog_file holds 3 of the 5 samples of the Catalog named in method, unchanged."
         },
         "changed_variable": "the length of the text",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -488,9 +488,9 @@
         "recipe": {
           "catalog_id": "openjtd-large-text-r1b",
           "sample_id": "lb1b-plain",
-          "catalog_path": "samples/native/long-text/lb1b.catalog.json",
-          "catalog_sha256": "49a8ef4153cca5b7afd339f75b39b294a0e9ba31661abfff0e73e44407b2dd70",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/lb1b.catalog.json",
+          "catalog_file_sha256": "49a8ef4153cca5b7afd339f75b39b294a0e9ba31661abfff0e73e44407b2dd70",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "control: no ruby. The text is the beginning of that of lb1-n60000",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -550,9 +550,9 @@
         "recipe": {
           "catalog_id": "openjtd-large-text-r1b",
           "sample_id": "lb1b-ruby",
-          "catalog_path": "samples/native/long-text/lb1b.catalog.json",
-          "catalog_sha256": "49a8ef4153cca5b7afd339f75b39b294a0e9ba31661abfff0e73e44407b2dd70",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/lb1b.catalog.json",
+          "catalog_file_sha256": "49a8ef4153cca5b7afd339f75b39b294a0e9ba31661abfff0e73e44407b2dd70",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "against lb1b-plain: three ruby annotations. Between lb1b-ruby and pb1-*: the place of the second one, here characters [19999, 20005) of the text (0-based)",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -611,9 +611,9 @@
         "recipe": {
           "catalog_id": "openjtd-large-text-r2",
           "sample_id": "lb2-mark-a",
-          "catalog_path": "samples/native/long-text/lb2.catalog.json",
-          "catalog_sha256": "487177798608d13f99307bd9b06fc9090cc440f21b2e7007d5535be15e3f53e8",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/lb2.catalog.json",
+          "catalog_file_sha256": "487177798608d13f99307bd9b06fc9090cc440f21b2e7007d5535be15e3f53e8",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "against lb1b-plain: the 8 characters from 19995 on (0-based) are ■; lb2-mark-a and lb2-mark-b differ in that place by one character",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -672,9 +672,9 @@
         "recipe": {
           "catalog_id": "openjtd-large-text-r2",
           "sample_id": "lb2-mark-b",
-          "catalog_path": "samples/native/long-text/lb2.catalog.json",
-          "catalog_sha256": "487177798608d13f99307bd9b06fc9090cc440f21b2e7007d5535be15e3f53e8",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/lb2.catalog.json",
+          "catalog_file_sha256": "487177798608d13f99307bd9b06fc9090cc440f21b2e7007d5535be15e3f53e8",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "against lb1b-plain: the 8 characters from 19996 on (0-based) are ■; lb2-mark-a and lb2-mark-b differ in that place by one character",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -734,9 +734,9 @@
         "recipe": {
           "catalog_id": "openjtd-part-boundary-r1",
           "sample_id": "pb1-ruby-ends",
-          "catalog_path": "samples/native/long-text/pb1.catalog.json",
-          "catalog_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/pb1.catalog.json",
+          "catalog_file_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "against lb1b-plain: three ruby annotations. Between lb1b-ruby and pb1-*: the place of the second one, here characters [19972, 19978) of the text (0-based)",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -796,9 +796,9 @@
         "recipe": {
           "catalog_id": "openjtd-part-boundary-r1",
           "sample_id": "pb1-in-reading",
-          "catalog_path": "samples/native/long-text/pb1.catalog.json",
-          "catalog_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/pb1.catalog.json",
+          "catalog_file_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "against lb1b-plain: three ruby annotations. Between lb1b-ruby and pb1-*: the place of the second one, here characters [19981, 19987) of the text (0-based)",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -858,9 +858,9 @@
         "recipe": {
           "catalog_id": "openjtd-part-boundary-r1",
           "sample_id": "pb1-between",
-          "catalog_path": "samples/native/long-text/pb1.catalog.json",
-          "catalog_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/pb1.catalog.json",
+          "catalog_file_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "against lb1b-plain: three ruby annotations. Between lb1b-ruby and pb1-*: the place of the second one, here characters [19988, 19994) of the text (0-based)",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -920,9 +920,9 @@
         "recipe": {
           "catalog_id": "openjtd-part-boundary-r1",
           "sample_id": "pb1-in-base",
-          "catalog_path": "samples/native/long-text/pb1.catalog.json",
-          "catalog_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/pb1.catalog.json",
+          "catalog_file_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "against lb1b-plain: three ruby annotations. Between lb1b-ruby and pb1-*: the place of the second one, here characters [19999, 20005) of the text (0-based)",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -982,9 +982,9 @@
         "recipe": {
           "catalog_id": "openjtd-part-boundary-r1",
           "sample_id": "pb1-before-base",
-          "catalog_path": "samples/native/long-text/pb1.catalog.json",
-          "catalog_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/pb1.catalog.json",
+          "catalog_file_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "against lb1b-plain: three ruby annotations. Between lb1b-ruby and pb1-*: the place of the second one, here characters [20002, 20008) of the text (0-based)",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -1044,9 +1044,9 @@
         "recipe": {
           "catalog_id": "openjtd-part-boundary-r1",
           "sample_id": "pb1-in-record",
-          "catalog_path": "samples/native/long-text/pb1.catalog.json",
-          "catalog_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/pb1.catalog.json",
+          "catalog_file_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "against lb1b-plain: three ruby annotations. Between lb1b-ruby and pb1-*: the place of the second one, here characters [20011, 20017) of the text (0-based)",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
@@ -1106,9 +1106,9 @@
         "recipe": {
           "catalog_id": "openjtd-part-boundary-r1",
           "sample_id": "pb1-ruby-starts",
-          "catalog_path": "samples/native/long-text/pb1.catalog.json",
-          "catalog_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
-          "note": "The document is not repeated here because its text is long. catalog_path is the Catalog named in method."
+          "catalog_file": "samples/native/long-text/pb1.catalog.json",
+          "catalog_file_sha256": "b181029a27d392945e1beec3e84e8fb1729649f859157d512f30372304475533",
+          "note": "The document is not repeated here because its text is long. catalog_file is the Catalog named in method."
         },
         "changed_variable": "against lb1b-plain: three ruby annotations. Between lb1b-ruby and pb1-*: the place of the second one, here characters [20021, 20027) of the text (0-based)",
         "notes": "Summary streams as Ichitaro saved them: author \"user\", company \"UNITCOM PC\", save times, and as template path a working path of the generator.",
