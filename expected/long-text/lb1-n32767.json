@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "input_id": "80027001-fb6f-4c09-ac72-80e9d92dba5f",
+  "input_sha256": "47abe5c4bff442417b6d3f1d99140920025a25b64c176f294904e51e57c93c57",
+  "surface": "/DocumentText stream of the native JTD (CFB); byte ranges are relative to that stream",
+  "surface_stream": "/DocumentText",
+  "surface_sha256": "d25bc442c1745ce541a912fa4ca58c9999a2854689697d0392ae7023d9f9ba65",
+  "producer": {
+    "implementation": "the contributor's reader of the stream bytes (see REPRODUCE.md); not an engine"
+  },
+  "evidence": "native authoring by Ichitaro 2026; the places and the bytes are read from the file, and the joined body is the text given to Ichitaro",
+  "body": {
+    "utf16_units": 32767,
+    "utf16be_sha256": "276934df9a718f84b46a265997f372838c0843dfe815c405123e7b099f1fddfb",
+    "readings": [],
+    "part_units": [
+      32767
+    ],
+    "note": "the text of all parts joined, with the bases and without the ruby records and readings"
+  },
+  "observations": [
+    {
+      "kind": "part-start",
+      "part": 1,
+      "part_units": 32767,
+      "byte_start": 32,
+      "byte_end": 64,
+      "raw": "7b2cff10ff10ff10ff116bb53002672c6587304c9577304f306a308b30683001"
+    },
+    {
+      "kind": "part-end",
+      "part": 1,
+      "part_units": 32767,
+      "byte_start": 65534,
+      "byte_end": 65566,
+      "raw": "5ead3067904a30765b5030693082305f3061306e58f0304c805e305330483002"
+    }
+  ]
+}

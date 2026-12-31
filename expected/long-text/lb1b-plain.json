@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "input_id": "ac9e8bb3-cbeb-4100-b494-d6c4a8db0b0b",
+  "input_sha256": "dc7dd92fb58e258de4392c920c72ff8e58f35eddf1963a365e01cd3e32958a55",
+  "surface": "/DocumentText stream of the native JTD (CFB); byte ranges are relative to that stream",
+  "surface_stream": "/DocumentText",
+  "surface_sha256": "73b072d90e93bf9882df111ff1f6a3fe216e7a400efca83f5776fb2b1fa87d18",
+  "producer": {
+    "implementation": "the contributor's reader of the stream bytes (see REPRODUCE.md); not an engine"
+  },
+  "evidence": "native authoring by Ichitaro 2026; the places and the bytes are read from the file, and the joined body is the text given to Ichitaro",
+  "body": {
+    "utf16_units": 40000,
+    "utf16be_sha256": "59cffd223111c472603aeb5be06783ec3a9779265d47ec5de640474de13b08ec",
+    "readings": [],
+    "part_units": [
+      20000,
+      20000
+    ],
+    "note": "the text of all parts joined, with the bases and without the ruby records and readings"
+  },
+  "observations": [
+    {
+      "kind": "part-start",
+      "part": 1,
+      "part_units": 20000,
+      "byte_start": 20,
+      "byte_end": 52,
+      "raw": "7b2cff10ff10ff10ff116bb53002672c6587304c9577304f306a308b30683001"
+    },
+    {
+      "kind": "part-end",
+      "part": 1,
+      "part_units": 20000,
+      "byte_start": 39988,
+      "byte_end": 40020,
+      "raw": "306e65877ae030673059304c30019806756a306f6bb5843d30543068306b5909"
+    },
+    {
+      "kind": "part-start",
+      "part": 2,
+      "part_units": 20000,
+      "byte_start": 40212,
+      "byte_end": 40244,
+      "raw": "304830663042308a307e305930025ddd6cbf3044306e905330926b69304f3068"
+    },
+    {
+      "kind": "part-end",
+      "part": 2,
+      "part_units": 20000,
+      "byte_start": 80180,
+      "byte_end": 80212,
+      "raw": "3057305f3068304d306e5f6230928abf3079308b305f3081306b66f83044305f"
+    },
+    {
+      "kind": "index",
+      "byte_start": 80404,
+      "byte_end": 80436,
+      "raw": "514c5354562e30310000000200004e200000000100004e200000000200000001",
+      "note": "the block with ID 0"
+    }
+  ]
+}

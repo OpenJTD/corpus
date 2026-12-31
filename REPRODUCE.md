@@ -123,3 +123,207 @@ with its defaults (no size, alignment, position or distance given).
 - Not shown: other ruby positions or placements (other selectors), ruby
   formatting, or any layout value of the PDFs (included only as references).
 <!-- native-documents: end -->
+
+<!-- long-text-and-line-end: begin -->
+# Native documents: long texts and line ends (lb1, lb1b, lb2, pb1, le1, kl1)
+
+| Issue | Documents |
+| --- | --- |
+| [rjtd#31](https://github.com/OpenJTD/rjtd/issues/31): a part ends inside a ruby annotation | `lb1b-ruby` and `pb1-*` (excluding the controls `pb1-ruby-ends` and `pb1-ruby-starts`, where a part ends right after or right before the annotation); control without ruby: `lb1b-plain` |
+| [rjtd#32](https://github.com/OpenJTD/rjtd/issues/32): a part ends inside a surrogate pair | `lb2-pair-a`; control `lb2-pair-b` |
+| [rjtd#34](https://github.com/OpenJTD/rjtd/issues/34): line and page breaks | `lb1-*`, `lb1b-*`, `lb2-*`, `pb1-*`, `le1-*` |
+| [rjtd#35](https://github.com/OpenJTD/rjtd/issues/35): ruby at the end of a line | `le1-ruby*` |
+| [rjtd#41](https://github.com/OpenJTD/rjtd/issues/41): punctuation at the start or the end of a line | `kl1-*`, `le1-period`, `le1-bracket`, `le1-ruby*-period`, `le1-page-period` |
+
+The PDFs embed subsets of the same font as those of the `rb15` documents above
+(YuMincho-Regular, Version 1.92), under the same terms. Their document information
+has the same fields and values apart from the timestamps, except that `/Author` is
+`(未設定)` ("not set") in the PDFs of the two documents made by hand (`lb2-pair-a`
+and `lb2-pair-b`).
+
+## Long texts (`samples/native/long-text/`)
+
+`lb1-n32767` has its text in one piece after `TextV.01`. In the other 15, the
+stream holds an index (`QLSTV.01`, the block with ID 0) and the text in two or
+three parts; rjtd describes this form in its
+[research record 0003](https://github.com/OpenJTD/rjtd/blob/9274a2510a181bd03ca508037185da7e49258e66/rjtd/docs/research/0003-document-text.md#visible-inline-ranges-and-explicit-page-boundaries).
+Lengths are in UTF-16 units.
+
+| Documents | Text | Parts | Pages in Ichitaro's PDF |
+| --- | --- | --- | --- |
+| `lb1-n32767` | 32,767 units | no index | 26 |
+| `lb1-n32768` | 32,768 units | 16,384 + 16,384 | 26 |
+| `lb1-n60000` | 60,000 units | 3 × 20,000 | 47 |
+| `lb1b-plain` | 40,000 units | 2 × 20,000 | 32 |
+| `lb2-mark-a`, `lb2-mark-b` | as `lb1b-plain`, with eight `■` near the middle | 2 × 20,000 | 32 |
+| `lb2-pair-a`, `lb2-pair-b` | as `lb2-mark-*`, with four `𠮷` (U+20BB7) for the eight `■` | 2 × 20,000 | 32 |
+| `lb1b-ruby`, `pb1-*` | as `lb1b-plain`, with three ruby annotations | 20,064 + 20,065 | 32 |
+
+In `lb2-pair-a`, part 1 ends between the two units of the third `𠮷`; in
+`lb2-pair-b`, it ends between the second and the third `𠮷`. Both PDFs draw `𠮷`
+four times, but the PDF text layer maps it to `□` (U+25A1). Allow for this when
+you compare extracted text.
+
+The ruby annotations have six base characters and a reading of seven. In
+`/DocumentText` each takes 49 units: a record of 12, a record of 7, the base,
+5 more units, a record of 7, the reading, and 5 more units. The six units of the
+base are part of the original 40,000, so each annotation adds 43 units, and the
+two parts together have 40,000 + 3 × 43 = 40,129 units. Only the place of the
+second annotation differs between `lb1b-ruby` and the `pb1-*` documents:
+
+| Document | Where part 1 ends |
+| --- | --- |
+| `pb1-ruby-ends` | right after the second annotation |
+| `pb1-in-reading` | after 3 of the 7 characters of its reading |
+| `pb1-between` | after 3 of the 7 units of the record before the reading |
+| `pb1-in-base`, `lb1b-ruby` | after 3 of the 6 characters of its base |
+| `pb1-before-base` | right before its base |
+| `pb1-in-record` | after 10 of the 12 units of its first record |
+| `pb1-ruby-starts` | right before the second annotation |
+
+`lb1b-ruby` and `pb1-in-base` have the same text and settings, and were made with
+different builds of the generator.
+
+## Line ends (`samples/native/line-end/`)
+
+### Paragraphs of 80 characters (`le1-*`)
+
+Every paragraph has 80 characters. The first one has `漢字` at characters 10–11,
+35–36 and 40–41 in all 11 documents, and at most one of these has a ruby
+annotation (`かんじ`). The nine documents in the table have three paragraphs. The
+last column gives the number of characters in each line of Ichitaro's PDF, with
+`/` between the paragraphs. Ichitaro prints a page number at the foot of every
+page, such as `-1-`; the numbers of lines in this section leave it out.
+
+| Document | Ruby on characters | Second paragraph | Lines in Ichitaro's PDF |
+| --- | --- | --- | --- |
+| `le1-fit` | none | no punctuation at the line end | 40 40 / 40 40 / 40 40 |
+| `le1-period` | none | character 41 is `。` | 40 40 / 39 40 1 / 40 40 |
+| `le1-bracket` | none | character 40 is `「` | 40 40 / 39 40 1 / 40 40 |
+| `le1-ruby10-fit` | 10–11 | as `le1-fit` | 40 40 / 40 40 / 40 40 |
+| `le1-ruby35-fit` | 35–36 | as `le1-fit` | 40 40 / 40 40 / 40 40 |
+| `le1-ruby40-fit` | 40–41 | as `le1-fit` | 39 40 1 / 40 40 / 40 40 |
+| `le1-ruby10-period` | 10–11 | as `le1-period` | 40 40 / 39 40 1 / 40 40 |
+| `le1-ruby35-period` | 35–36 | as `le1-period` | 40 40 / 39 40 1 / 40 40 |
+| `le1-ruby40-period` | 40–41 | as `le1-period` | 39 40 1 / 39 40 1 / 40 40 |
+
+`le1-page-fit` and `le1-page-period` have 24 paragraphs and two pages. Their
+second paragraphs are those of `le1-fit` and `le1-period`, and are broken in the
+same way; all other paragraphs are 40 40. So `le1-page-fit` has 48 lines (40 and
+8 on the two pages) and `le1-page-period` has 49 (40 and 9).
+
+### Punctuation at the 40-character boundary (`kl1-*`)
+
+Each document has one paragraph of `あ` and `い`, and all but `kl1-plain` have
+punctuation. The first six are the examples of rjtd#41, with the settings of a new
+document. The last column gives the number of characters in the first line, and
+then the text of the second line.
+
+| Document | Text | Lines in Ichitaro's PDF |
+| --- | --- | --- |
+| `kl1-plain` | 40 × `あ` + `い` (plain text, for comparison) | 40 / `い` |
+| `kl1-period` | 40 × `あ` + `。い` | 39 / `あ。い` |
+| `kl1-comma` | 40 × `あ` + `、い` | 39 / `あ、い` |
+| `kl1-close` | 40 × `あ` + `」い` | 39 / `あ」い` |
+| `kl1-open` | 39 × `あ` + `「い」` | 39 / `「い」` |
+| `kl1-paren` | 39 × `あ` + `（い）` | 39 / `（い）` |
+
+The other four have the text 20 × `あ` + `、` + 19 × `あ` + `。い`, and differ only in
+the settings of Ichitaro's typesetting (体裁) for the document. The Catalog gives
+their page settings; the values are those of a new document (40 characters × 40
+lines, margins of 30 mm).
+
+| Document | Settings changed | Lines in Ichitaro's PDF |
+| --- | --- | --- |
+| `kl1-inner` | none | 41 / `い` |
+| `kl1-inner-no-push-in` | 追い込み off | 39 / `あ。い` |
+| `kl1-inner-hanging` | 追い込み off, ぶら下げ on | 41 / `い` |
+| `kl1-inner-no-kinsoku` | 禁則処理 off | 40 / `。い` |
+
+禁則処理 is the handling of characters that must not start or end a line, 追い込み
+("push in") pulls a character into the line, and ぶら下げ ("hanging") lets
+punctuation stand outside the right margin. In a new document, the first two are on
+and the third is off. Turning 禁則処理 off also turns off 追い込み and the handling of
+adjacent brackets (括弧類の重なり処理). In the first line of `kl1-inner`, `、` and `。` take half the
+usual width; in that of `kl1-inner-hanging`, `。` is outside the right margin.
+
+## Expected files
+
+The expected files hold bytes of `/DocumentText`. A script of the contributor,
+which is not published, read them from the files. In the 15 documents with an
+index, it finds the parts with the block list at the end of the stream and the
+lengths in the index. In the other 22 (`lb1-n32767` and the 21 short documents),
+the text is one piece after `TextV.01`, which is followed by its length. The
+script finds the ruby annotations by their records.
+
+- `index`: the block with ID 0.
+- `part-start`, `part-end`: the first and the last 16 units of each part.
+- `inline`, `skipped-inline`: the base and the reading of each ruby annotation,
+  named as in the `rb15` files. When a part ends inside one, its two pieces are
+  `inline-piece` or `skipped-inline-piece`.
+- `text`: the text outside the ruby annotations, in the short documents only. In a
+  document without ruby, this is the whole text.
+
+`body` is not checked by `verify.py`. It gives the length and the SHA-256 of the
+whole text in UTF-16BE (all parts joined, with the bases and without the ruby
+records and readings), the readings, and the length of each part. This text
+matches the Sample Catalog (for `lb2-pair-*`, that of `lb2-mark-*` with the
+replacement).
+
+The numbers of pages and lines above are read from the PDFs. They are not in the
+expected files.
+
+`manifest.json` does not repeat the text of the 14 generated long documents: their
+`recipe` has a `catalog_file`, like that of the short ones, but no `document`.
+For these 14, `verify.py` checks the Catalog and that it contains the sample, but
+it cannot detect a `sample_id` that points to another sample of the same Catalog.
+The text and the places of the ruby annotations in each of them were therefore
+compared with its sample separately, and they are the same.
+The Catalog that was run for `lb1-*` has five samples. `lb1.catalog.json` holds only
+the three that are published here, so its SHA-256 differs from the one in
+`provenance.method`. The other five Catalogs are the files that were run.
+
+## Not shown
+
+These documents do not cover:
+
+- fonts, font sizes, paper sizes and line-breaking settings other than those above
+- vertical text
+- half-width and Latin text
+- two or more punctuation marks in a row at the end of a line
+- a ruby base that is longer than a line
+- a part that ends inside a table, a note or a header
+- summary version strings other than `2026-8/Pro/Government`, which all 37 have
+
+Also note:
+
+- Only one document (`lb2-pair-a`) has a part that ends inside a surrogate pair.
+- The tables give lines and pages, not the positions of the characters.
+- These files do not decode the meaning of the ruby records.
+
+## Regenerating the documents
+
+`lb1-*`, `lb1b-*` and `lb2-mark-*` were made by a development build of the
+generator numbered 0.58.0, and `pb1-*`, `le1-*` and `kl1-*` by one numbered 0.62.0. Neither
+build is in the public repository. The public release, which is also numbered
+0.62.0, compiles all 35 samples to the same Recipes (same SHA-256), but they have
+not been regenerated with it. The two documents with the same text and settings,
+`lb1b-ruby` (0.58.0) and `pb1-in-base` (0.62.0), were made two weeks apart, and
+their `/DocumentText` is the same byte for byte.
+
+Regenerating them needs Windows, Ichitaro 2026 and Node.js 22 or later, and Ichitaro
+must be closed. In a checkout of
+[openjtd-specimens at v0.62.0](https://github.com/SH1R4S4G1/openjtd-specimens/tree/v0.62.0),
+for example for `le1`:
+
+```powershell
+mkdir tmp, output
+node bin/ichitaro-request.mjs <path>/le1.catalog.json tmp/le1 runs --pdf
+node bin/ichitaro-package.mjs tmp/le1 output/le1
+```
+
+Each sample is then in `output/le1/samples/<sample>/` as `document.jtd` and
+`document.pdf`. The files will not be the same byte for byte, because the summary
+streams hold the save time and a working path; compare `/DocumentText`. The steps for
+`lb2-pair-a` and `lb2-pair-b` are in `samples/native/long-text/hand-made.md`.
+<!-- long-text-and-line-end: end -->

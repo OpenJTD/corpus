@@ -30,6 +30,24 @@ expected observations are rjtd text-map spans of `/DocumentText`; see
 [REPRODUCE.md](REPRODUCE.md).
 <!-- native-documents: end -->
 
+<!-- long-text-and-line-end: begin -->
+`samples/native/long-text/` and `samples/native/line-end/` hold 37 native
+documents saved by Ichitaro 2026, each with Ichitaro's own PDF. They were made
+for the rjtd issues
+[#31](https://github.com/OpenJTD/rjtd/issues/31),
+[#32](https://github.com/OpenJTD/rjtd/issues/32),
+[#34](https://github.com/OpenJTD/rjtd/issues/34),
+[#35](https://github.com/OpenJTD/rjtd/issues/35) and
+[#41](https://github.com/OpenJTD/rjtd/issues/41): 16 documents of 32,767 to
+60,000 UTF-16 units, most of them stored in two or three parts, and 21 short
+ones for line-end behavior (punctuation and ruby). 35 were generated from Sample
+Catalogs, which are in the same folders, and two were made by hand. The text is
+self-authored. The documents, the Catalogs, the expected observations and the
+PDFs are published under Apache-2.0, except the font subsets embedded in the
+PDFs, which stay under their provider's terms. The expected observations are read
+from the stream bytes, not from an engine; see [REPRODUCE.md](REPRODUCE.md).
+<!-- long-text-and-line-end: end -->
+
 ## Manifest tools
 
 Run from the corpus checkout:
