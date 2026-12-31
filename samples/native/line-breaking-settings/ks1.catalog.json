@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 1,
+  "id": "openjtd-kinsoku-store-r1",
+  "samples": [
+    {
+      "id": "ks1-push-bracket-off",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.pushIn",
+          "value": false
+        },
+        {
+          "property": "typesetting.bracketOverlap",
+          "value": false
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "pushIn": false,
+          "bracketOverlap": false
+        }
+      }
+    },
+    {
+      "id": "ks1-hang-bracket-off",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.pushIn",
+          "value": false
+        },
+        {
+          "property": "typesetting.hanging",
+          "value": true
+        },
+        {
+          "property": "typesetting.bracketOverlap",
+          "value": false
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "pushIn": false,
+          "hanging": true,
+          "bracketOverlap": false
+        }
+      }
+    },
+    {
+      "id": "ks1-justify-off",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.justification",
+          "value": false
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "justification": false
+        }
+      }
+    },
+    {
+      "id": "ks1-justify-kinsoku-off",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.justification",
+          "value": false
+        },
+        {
+          "property": "typesetting.kinsoku",
+          "value": false
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "justification": false,
+          "kinsoku": false
+        }
+      }
+    },
+    {
+      "id": "ks1-western-space-off",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.westernSpace",
+          "value": false
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "westernSpace": false
+        }
+      }
+    },
+    {
+      "id": "ks1-western-tight-off",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.westernTight",
+          "value": false
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "westernTight": false
+        }
+      }
+    },
+    {
+      "id": "ks1-ja-alnum-off",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.japaneseFontHalfAlnum",
+          "value": false
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "japaneseFontHalfAlnum": false
+        }
+      }
+    },
+    {
+      "id": "ks1-start-add-two",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineStartForbidden",
+          "value": "、。，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟〵ーぁ"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineStartForbidden": "、。，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟〵ーぁ"
+        }
+      }
+    },
+    {
+      "id": "ks1-start-swap-one",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineStartForbidden",
+          "value": "、。，．？ー）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟〵"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineStartForbidden": "、。，．？ー）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟〵"
+        }
+      }
+    },
+    {
+      "id": "ks1-start-drop-last",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineStartForbidden",
+          "value": "、。，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineStartForbidden": "、。，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟"
+        }
+      }
+    },
+    {
+      "id": "ks1-start-long",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineStartForbidden",
+          "value": "、。，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟〵ぁぃぅぇぉっゃゅょゎー"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineStartForbidden": "、。，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟〵ぁぃぅぇぉっゃゅょゎー"
+        }
+      }
+    },
+    {
+      "id": "ks1-short",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineStartForbidden",
+          "value": "、。"
+        },
+        {
+          "property": "typesetting.lineEndForbidden",
+          "value": "（"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineStartForbidden": "、。",
+          "lineEndForbidden": "（"
+        }
+      }
+    },
+    {
+      "id": "ks1-end-drop-first",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineEndForbidden",
+          "value": "〔［｛〈《「『【([{｢〝〳〴"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineEndForbidden": "〔［｛〈《「『【([{｢〝〳〴"
+        }
+      }
+    },
+    {
+      "id": "ks1-end-add",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineEndForbidden",
+          "value": "（〔［｛〈《「『【([{｢〝〳〴＜"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineEndForbidden": "（〔［｛〈《「『【([{｢〝〳〴＜"
+        }
+      }
+    },
+    {
+      "id": "ks1-end-swap",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineEndForbidden",
+          "value": "（〔［＜〈《「『【([{｢〝〳〴"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineEndForbidden": "（〔［＜〈《「『【([{｢〝〳〴"
+        }
+      }
+    },
+    {
+      "id": "ks1-mixed",
+      "title": "体裁の設定の保存",
+      "purpose": "同じ本文で、体裁の設定または禁則文字の一覧だけを変えて、保存される値を比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.pushIn",
+          "value": false
+        },
+        {
+          "property": "typesetting.lineStartForbidden",
+          "value": "、。，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞ〟〵々"
+        },
+        {
+          "property": "typesetting.lineEndForbidden",
+          "value": "（〔［｛〈《「『【([{｢〝〳"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "pushIn": false,
+          "lineStartForbidden": "、。，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞ〟〵々",
+          "lineEndForbidden": "（〔［｛〈《「『【([{｢〝〳"
+        }
+      }
+    }
+  ]
+}

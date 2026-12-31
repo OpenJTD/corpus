@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "id": "openjtd-kinsoku-store-r2",
+  "samples": [
+    {
+      "id": "ks2-start-7",
+      "title": "禁則文字の一覧の保存と折り返し",
+      "purpose": "禁則文字の一覧だけを変えて、保存される値と、1 行 40 字の段落の折り返しを比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineStartForbidden",
+          "value": "、。，．？！）"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineStartForbidden": "、。，．？！）"
+        }
+      }
+    },
+    {
+      "id": "ks2-end-7",
+      "title": "禁則文字の一覧の保存と折り返し",
+      "purpose": "禁則文字の一覧だけを変えて、保存される値と、1 行 40 字の段落の折り返しを比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineEndForbidden",
+          "value": "（〔［｛〈《「"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineEndForbidden": "（〔［｛〈《「"
+        }
+      }
+    },
+    {
+      "id": "ks2-start-23",
+      "title": "禁則文字の一覧の保存と折り返し",
+      "purpose": "禁則文字の一覧だけを変えて、保存される値と、1 行 40 字の段落の折り返しを比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineStartForbidden",
+          "value": "、。，．？！）〕］｝〉》」』】､｡,.?!)]"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああ、あああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineStartForbidden": "、。，．？！）〕］｝〉》」』】､｡,.?!)]"
+        }
+      }
+    },
+    {
+      "id": "ks2-no-period",
+      "title": "禁則文字の一覧の保存と折り返し",
+      "purpose": "禁則文字の一覧だけを変えて、保存される値と、1 行 40 字の段落の折り返しを比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineStartForbidden",
+          "value": "、，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟〵"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああああああああああああああああああああああ。い",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineStartForbidden": "、，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟〵"
+        }
+      }
+    },
+    {
+      "id": "ks2-add-i",
+      "title": "禁則文字の一覧の保存と折り返し",
+      "purpose": "禁則文字の一覧だけを変えて、保存される値と、1 行 40 字の段落の折り返しを比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 41
+        },
+        {
+          "property": "typesetting.lineStartForbidden",
+          "value": "、。，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟〵い"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "ああああああああああああああああああああああああああああああああああああああああい",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineStartForbidden": "、。，．？！）〕］｝〉》」』】､｡,.?!)]}｣ﾞﾟ〟〵い"
+        }
+      }
+    },
+    {
+      "id": "ks2-no-open",
+      "title": "禁則文字の一覧の保存と折り返し",
+      "purpose": "禁則文字の一覧だけを変えて、保存される値と、1 行 40 字の段落の折り返しを比べる。",
+      "feature": "document-typesetting",
+      "testIntent": "comparison",
+      "tags": [
+        "typesetting",
+        "punctuation"
+      ],
+      "expected": [
+        {
+          "property": "text.paragraphCount",
+          "value": 1
+        },
+        {
+          "property": "text.length",
+          "value": 42
+        },
+        {
+          "property": "typesetting.lineEndForbidden",
+          "value": "（〔［｛〈《『【([{｢〝〳〴"
+        }
+      ],
+      "document": {
+        "kind": "text",
+        "text": "あああああああああああああああああああああああああああああああああああああああ「い」",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 30,
+          "marginRight": 30,
+          "layoutPriority": "counts"
+        },
+        "typesetting": {
+          "lineEndForbidden": "（〔［｛〈《『【([{｢〝〳〴"
+        }
+      }
+    }
+  ]
+}

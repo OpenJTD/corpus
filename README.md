@@ -48,6 +48,19 @@ PDFs, which stay under their provider's terms. The expected observations are rea
 from the stream bytes, not from an engine; see [REPRODUCE.md](REPRODUCE.md).
 <!-- long-text-and-line-end: end -->
 
+<!-- line-breaking-settings: begin -->
+`samples/native/line-breaking-settings/` holds 25 short native documents saved by
+Ichitaro 2026, each with Ichitaro's own PDF. They show how the settings for Japanese
+line breaking are stored in `/DocumentViewStyles`, and were made for
+[rjtd#41](https://github.com/OpenJTD/rjtd/issues/41) and
+[spec#3](https://github.com/OpenJTD/spec/pull/3). 22 were generated from two Sample
+Catalogs, which are in the same folder, and three were made by hand. The text is
+self-authored. The documents, the Catalogs, the expected observations and the PDFs
+are published under Apache-2.0, except the font subsets embedded in the PDFs, which
+stay under their provider's terms. The expected observations are read from the stream
+bytes, not from an engine; see [REPRODUCE.md](REPRODUCE.md).
+<!-- line-breaking-settings: end -->
+
 ## Manifest tools
 
 Run from the corpus checkout:

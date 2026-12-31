@@ -327,3 +327,142 @@ Each sample is then in `output/le1/samples/<sample>/` as `document.jtd` and
 streams hold the save time and a working path; compare `/DocumentText`. The steps for
 `lb2-pair-a` and `lb2-pair-b` are in `samples/native/long-text/hand-made.md`.
 <!-- long-text-and-line-end: end -->
+
+<!-- line-breaking-settings: begin -->
+# Native documents: line-breaking settings (ks1, ks2, ks3m, ks3mr)
+
+These 25 documents are in `samples/native/line-breaking-settings/`. They belong to
+[rjtd#41](https://github.com/OpenJTD/rjtd/issues/41) and to the section
+"Japanese line-breaking settings" of
+[RFC 0002 in spec#3](https://github.com/OpenJTD/spec/blob/bf114518c89eea691a7cc5d9a36df7c6da41d67c/rfc/0002-document-text.md#japanese-line-breaking-settings),
+which describes how to read the stored values.
+
+The settings are those of 文書スタイル → 体裁 → 和文体裁 in Ichitaro. Two of them are lists
+of characters: 行頭禁則文字 (not allowed at the start of a line) and 行末禁則文字 (not
+allowed at the end of a line). A new document uses the lists that are built into
+Ichitaro 2026. They have 29 and 16 characters.
+
+The PDFs embed subsets of the same font as those of the `rb15` documents above
+(YuMincho-Regular, Version 1.92), under the same terms.
+
+## Generated documents (`ks1-*`, `ks2-*`)
+
+Each document has one paragraph. The Catalogs give the page settings of a new
+document (40 characters × 40 lines, margins of 30 mm) and the changed settings.
+
+In the first two tables, the text is that of `kl1-inner` (in
+`samples/native/line-end/`): 20 × `あ` + `、` + 19 × `あ` + `。い`. `kl1-inner` has the
+same page settings and no changed setting, so it is the control. Its first line has
+41 characters, and its second line is `い`. The last column of the tables gives the
+number of characters in the first line of Ichitaro's PDF, and then the text of the
+second line.
+
+### Options
+
+| Document | Settings changed | Lines in Ichitaro's PDF |
+| --- | --- | --- |
+| `ks1-push-bracket-off` | 追い込み off, 括弧類の重なり処理 off | 39 / `あ。い` |
+| `ks1-hang-bracket-off` | 追い込み off, ぶら下げ on, 括弧類の重なり処理 off | 41 / `い` |
+| `ks1-justify-off` | ジャスティフィケーション off | 41 / `い` |
+| `ks1-justify-kinsoku-off` | ジャスティフィケーション off, 禁則処理 off | 40 / `。い` |
+| `ks1-western-space-off` | 和欧文間スペース off | 41 / `い` |
+| `ks1-western-tight-off` | 欧文密着 off | 41 / `い` |
+| `ks1-ja-alnum-off` | 和文フォント半角英数字 off | 41 / `い` |
+
+The section on `kl1-*` above explains 追い込み, ぶら下げ, 禁則処理 and
+括弧類の重なり処理, and what else 禁則処理 turns off. ジャスティフィケーション is
+justification. 和欧文間スペース is the space between Japanese and Western text,
+欧文密着 is close-set Western text, and 和文フォント半角英数字 uses the Japanese font for
+half-width letters and digits.
+
+### Lists
+
+| Document | List | Change from the built-in list | List length | Lines in Ichitaro's PDF |
+| --- | --- | --- | ---: | --- |
+| `ks1-start-swap-one` | 行頭禁則文字 | `！` replaced with `ー` | 29 | 41 / `い` |
+| `ks1-start-drop-last` | 行頭禁則文字 | `〵` removed | 28 | 41 / `い` |
+| `ks1-start-add-two` | 行頭禁則文字 | `ーぁ` added at the end | 31 | 41 / `い` |
+| `ks1-start-long` | 行頭禁則文字 | `ぁぃぅぇぉっゃゅょゎー` added at the end | 40 | 41 / `い` |
+| `ks2-start-7` | 行頭禁則文字 | only the first 7 characters | 7 | 41 / `い` |
+| `ks2-start-23` | 行頭禁則文字 | only the first 23 characters | 23 | 41 / `い` |
+| `ks1-end-swap` | 行末禁則文字 | `｛` replaced with `＜` | 16 | 41 / `い` |
+| `ks1-end-drop-first` | 行末禁則文字 | `（` removed | 15 | 41 / `い` |
+| `ks1-end-add` | 行末禁則文字 | `＜` added at the end | 17 | 41 / `い` |
+| `ks2-end-7` | 行末禁則文字 | only the first 7 characters | 7 | 41 / `い` |
+| `ks1-short` | 行頭禁則文字 | only the first 2 characters | 2 | 41 / `い` |
+| | 行末禁則文字 | only the first 1 character | 1 | |
+| `ks1-mixed` (also 追い込み off) | 行頭禁則文字 | `ﾟ` removed, `々` added at the end | 29 | 39 / `あ。い` |
+| | 行末禁則文字 | `〴` removed | 15 | |
+
+### Lists that change the line break
+
+These three documents have other texts. Each one has the same text as its control,
+which is in `samples/native/line-end/`. The Catalog entries of these three controls
+do not give the page settings, so they are those of a new document. The values are the
+same as in `ks2-*`, but section `0x1006` of `/DocumentViewStyles` is stored differently.
+
+| Document | Text | Change from the built-in list | Lines in Ichitaro's PDF | Control |
+| --- | --- | --- | --- | --- |
+| `ks2-no-period` | 40 × `あ` + `。い` | `。` removed from 行頭禁則文字 | 40 / `。い` | `kl1-period`: 39 / `あ。い` |
+| `ks2-add-i` | 40 × `あ` + `い` | `い` added at the end of 行頭禁則文字 | 39 / `あい` | `kl1-plain`: 40 / `い` |
+| `ks2-no-open` | 39 × `あ` + `「い」` | `「` removed from 行末禁則文字 | 40 / `い」` | `kl1-open`: 39 / `「い」` |
+
+## Documents made by hand (`ks3m-base`, `ks3mr-*`)
+
+These show the lists before a change, after it, and after changing them back in the
+dialog. The text is `あいう`. The steps are in
+`samples/native/line-breaking-settings/hand-made.md`.
+
+| Document | Made from | Change |
+| --- | --- | --- |
+| `ks3m-base` | a new document | none |
+| `ks3mr-changed` | `ks3m-base` | `。` removed from 行頭禁則文字, `い` added at the end of 行末禁則文字 |
+| `ks3mr-restored` | `ks3mr-changed` | both lists changed back |
+
+The stored bytes of the two lists in `ks3mr-restored` are the same as in `ks3m-base`.
+
+## Expected files
+
+The expected files hold the bytes of three sections of `/DocumentViewStyles`: `0x1007`
+(options), `0x1008` (行頭禁則文字) and `0x1009` (行末禁則文字). They do not say what the
+values mean.
+
+- `section_start` and `section_end` give the place of the section, with its header of
+  four bytes (code and payload length, both BE-u16).
+- `payload` holds the bytes after the header.
+- `raw` holds the bytes from `byte_start` to `byte_end`. `verify.py` compares these with
+  the file. It accepts only even offsets, so `raw` includes one more byte before a
+  section that starts at an odd offset, and one more after a section that ends at one.
+
+`verify.py` does not check `payload`, `section_start` and `section_end`. They were
+compared with `raw` separately.
+
+For comparison, `kl1-inner` has these payloads: `84 07 00 00 80 07 05 01 01 00`
+(`0x1007`), `00 00 00 20 00 00` (`0x1008`) and `00 00 01 00 00` (`0x1009`). The two lists
+have the same payloads in `ks3m-base`. Its `0x1007` has one more value (`0b`: group 2,
+bit 2), but the four options that the RFC describes read the same.
+
+The numbers of characters in each line are read from the PDFs. They are not in the
+expected files.
+
+## Not shown
+
+These documents do not cover:
+
+- settings of page styles and frames, and documents with several sheets
+- vertical text, and Western text: the options for Western text are changed, but the
+  documents contain none
+- how ジャスティフィケーション is stored: turning it off changes none of these three
+  sections. In `ks1-justify-off`, section `0x100b` differs from that of `kl1-inner`,
+  but it is not decoded
+- an Ichitaro whose own default settings were changed
+- summary version strings other than `2026-8/Pro/Government`, which all 25 have
+
+## Regenerating the documents
+
+`ks1-*` and `ks2-*` were made by the same development build of the generator as `kl1-*`.
+The public release 0.62.0 compiles all 22 samples to the same Recipes, but they have
+not been regenerated with it. The commands in the section on `lb1` to `kl1` above work
+for `ks1.catalog.json` and `ks2.catalog.json` too; compare the three sections of
+`/DocumentViewStyles`.
+<!-- line-breaking-settings: end -->
