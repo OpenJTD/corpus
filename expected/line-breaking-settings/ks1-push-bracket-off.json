@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "input_id": "3e45fed9-992b-4e3b-9656-c3de27abcc75",
+  "input_sha256": "d38604dc3cc6523db350b5770d18ee301a84ac5ee7209fcfe7dbf630056483f3",
+  "surface": "/DocumentViewStyles stream of the native JTD (CFB); byte ranges are relative to that stream",
+  "surface_stream": "/DocumentViewStyles",
+  "surface_sha256": "d4434e95ba555fe9242b69f36287425a5ec7b1448c0ed34c732cd0da2989de68",
+  "producer": {
+    "implementation": "the contributor's reader of the stream bytes (see REPRODUCE.md); not an engine"
+  },
+  "evidence": "native authoring by Ichitaro 2026; the places and the bytes of the three sections are read from the file. What the values mean is not part of this file.",
+  "observations": [
+    {
+      "kind": "section",
+      "section": "0x1007",
+      "byte_start": 344,
+      "byte_end": 362,
+      "section_start": 345,
+      "section_end": 362,
+      "raw": "001007000d84030000007701030102020200",
+      "payload": "84030000007701030102020200"
+    },
+    {
+      "kind": "section",
+      "section": "0x1008",
+      "byte_start": 362,
+      "byte_end": 372,
+      "section_start": 362,
+      "section_end": 372,
+      "raw": "10080006000000200000",
+      "payload": "000000200000"
+    },
+    {
+      "kind": "section",
+      "section": "0x1009",
+      "byte_start": 372,
+      "byte_end": 382,
+      "section_start": 372,
+      "section_end": 381,
+      "raw": "10090005000001000010",
+      "payload": "0000010000"
+    }
+  ]
+}
