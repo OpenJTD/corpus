@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "input_id": "5194f78d-ecfc-4741-bb4d-a98ea76bb652",
+  "input_sha256": "1bf8e2ea239a572ed7bffdb31f34d7ff99d8c440e0c5777febda6c3f6341c4ec",
+  "surface": "/DocumentText stream of the native JTD (CFB); byte ranges are relative to that stream",
+  "surface_stream": "/DocumentText",
+  "surface_sha256": "e9c639abe16def18018b7c4564339214cf61bb7cd0c46140fcc46451788dc9df",
+  "producer": {
+    "implementation": "the contributor's reader of the stream bytes (see REPRODUCE.md); not an engine"
+  },
+  "evidence": "native authoring by Ichitaro 2026; the places and the bytes are read from the file. What the records mean, and the rows in the PDF, are not part of this file.",
+  "observations": [
+    {
+      "kind": "text",
+      "byte_start": 32,
+      "byte_end": 46,
+      "text": "段落一です。\n"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 46,
+      "byte_end": 100,
+      "raw": "001c0010001b0000008f000f00a000000000001600000014004e00160000001400260012000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 100,
+      "byte_end": 124,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 124,
+      "byte_end": 126,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 126,
+      "byte_end": 180,
+      "raw": "001c0010001b0000008f000f00a000000000001300000000004e00130000000000260013000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 180,
+      "byte_end": 204,
+      "raw": "001c0030000c00000002005000ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 204,
+      "byte_end": 208,
+      "text": "左一"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 208,
+      "byte_end": 232,
+      "raw": "001c0030000c00000052007800ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 232,
+      "byte_end": 236,
+      "text": "右一"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 236,
+      "byte_end": 260,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 260,
+      "byte_end": 262,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 262,
+      "byte_end": 316,
+      "raw": "001c0010001b0000008f000f00a000000000001500000014004e00150000001400260011000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 316,
+      "byte_end": 340,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 340,
+      "byte_end": 342,
+      "raw": "000e"
+    },
+    {
+      "kind": "text",
+      "byte_start": 342,
+      "byte_end": 362,
+      "text": "\n段落二です。\n\n\n"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 362,
+      "byte_end": 416,
+      "raw": "001c0010001b0000008f000f00a000000000001600000014004e00160000001400260012000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 416,
+      "byte_end": 440,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 440,
+      "byte_end": 442,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 442,
+      "byte_end": 496,
+      "raw": "001c0010001b0000008f000f00a000000000001300000000004e00130000000000260013000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 496,
+      "byte_end": 520,
+      "raw": "001c0030000c00000002005000ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 520,
+      "byte_end": 524,
+      "text": "左二"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 524,
+      "byte_end": 548,
+      "raw": "001c0030000c00000052007800ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 548,
+      "byte_end": 552,
+      "text": "右二"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 552,
+      "byte_end": 576,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 576,
+      "byte_end": 578,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 578,
+      "byte_end": 632,
+      "raw": "001c0010001b0000008f000f00a000000000001500000014004e00150000001400260011000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 632,
+      "byte_end": 656,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 656,
+      "byte_end": 658,
+      "raw": "000e"
+    },
+    {
+      "kind": "text",
+      "byte_start": 658,
+      "byte_end": 676,
+      "text": "\n\n段落三です。\n"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 676,
+      "byte_end": 730,
+      "raw": "001c0010001b0000008f000f00a000000000001600000014004e00160000001400260012000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 730,
+      "byte_end": 754,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 754,
+      "byte_end": 756,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 756,
+      "byte_end": 810,
+      "raw": "001c0010001b0000008f000f00a000000000001300000000004e00130000000000260013000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 810,
+      "byte_end": 834,
+      "raw": "001c0030000c00000002005000ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 834,
+      "byte_end": 838,
+      "text": "左三"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 838,
+      "byte_end": 862,
+      "raw": "001c0030000c00000052007800ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 862,
+      "byte_end": 866,
+      "text": "右三"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 866,
+      "byte_end": 890,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 890,
+      "byte_end": 892,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 892,
+      "byte_end": 946,
+      "raw": "001c0010001b0000008f000f00a000000000001500000014004e00150000001400260011000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 946,
+      "byte_end": 970,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 970,
+      "byte_end": 972,
+      "raw": "000e"
+    },
+    {
+      "kind": "text",
+      "byte_start": 972,
+      "byte_end": 974,
+      "text": "\n"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 974,
+      "byte_end": 1028,
+      "raw": "001c0010001b0000008f000f00a000000000001600000014004e00160000001400260012000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1028,
+      "byte_end": 1052,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 1052,
+      "byte_end": 1054,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 1054,
+      "byte_end": 1108,
+      "raw": "001c0010001b0000008f000f00a000000000001300000000004e00130000000000260013000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1108,
+      "byte_end": 1132,
+      "raw": "001c0030000c00000002005000ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 1132,
+      "byte_end": 1136,
+      "text": "左四"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1136,
+      "byte_end": 1160,
+      "raw": "001c0030000c00000052007800ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 1160,
+      "byte_end": 1164,
+      "text": "右四"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1164,
+      "byte_end": 1188,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 1188,
+      "byte_end": 1190,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 1190,
+      "byte_end": 1244,
+      "raw": "001c0010001b0000008f000f00a000000000001500000014004e00150000001400260011000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1244,
+      "byte_end": 1268,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 1268,
+      "byte_end": 1270,
+      "raw": "000e"
+    },
+    {
+      "kind": "text",
+      "byte_start": 1270,
+      "byte_end": 1284,
+      "text": "段落四です。\n"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 1284,
+      "byte_end": 1338,
+      "raw": "001c0010001b0000008f000f00a000000000001600000014004e00160000001400260012000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1338,
+      "byte_end": 1362,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 1362,
+      "byte_end": 1364,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 1364,
+      "byte_end": 1418,
+      "raw": "001c0010001b0000008f000f00a000000000001300000000004e00130000000000260013000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1418,
+      "byte_end": 1442,
+      "raw": "001c0030000c00000002005000ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 1442,
+      "byte_end": 1450,
+      "text": "左五い\n"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1450,
+      "byte_end": 1474,
+      "raw": "001c0030000c00000052007800ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 1474,
+      "byte_end": 1480,
+      "text": "右五い"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1480,
+      "byte_end": 1504,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 1504,
+      "byte_end": 1506,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 1506,
+      "byte_end": 1560,
+      "raw": "001c0010001b0000008f000f00a000000000001300000000004e00130000000000260013000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1560,
+      "byte_end": 1584,
+      "raw": "001c0030000c00000002005000ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 1584,
+      "byte_end": 1592,
+      "text": "左五ろ\n"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1592,
+      "byte_end": 1616,
+      "raw": "001c0030000c00000052007800ff0000000c00000030001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1616,
+      "byte_end": 1640,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 1640,
+      "byte_end": 1642,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 1642,
+      "byte_end": 1696,
+      "raw": "001c0010001b0000008f000f00a000000000001300000000004e00130000000000260013000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1696,
+      "byte_end": 1720,
+      "raw": "001c0030000c00000002005000ff0000000c00000030001f"
+    },
+    {
+      "kind": "text",
+      "byte_start": 1720,
+      "byte_end": 1726,
+      "text": "左五は"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1726,
+      "byte_end": 1750,
+      "raw": "001c0030000c00000052007800ff0000000c00000030001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1750,
+      "byte_end": 1774,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 1774,
+      "byte_end": 1776,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 1776,
+      "byte_end": 1830,
+      "raw": "001c0010001b0000008f000f00a000000000001500000014004e00150000001400260011000000000025ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 1830,
+      "byte_end": 1854,
+      "raw": "001c0030000c0000007a00a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 1854,
+      "byte_end": 1856,
+      "raw": "000e"
+    },
+    {
+      "kind": "text",
+      "byte_start": 1856,
+      "byte_end": 1868,
+      "text": "段落五です。"
+    }
+  ]
+}

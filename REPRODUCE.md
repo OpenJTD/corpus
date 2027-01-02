@@ -466,3 +466,140 @@ not been regenerated with it. The commands in the section on `lb1` to `kl1` abov
 for `ks1.catalog.json` and `ks2.catalog.json` too; compare the three sections of
 `/DocumentViewStyles`.
 <!-- line-breaking-settings: end -->
+
+<!-- paragraph-rows: begin -->
+# Native documents: rows of paragraphs (br1, pn9b, tr1m)
+
+These six documents are in `samples/native/paragraph-rows/`. `br1-*` and `pn9b-m30-s1000`
+are the examples in [rjtd#46](https://github.com/OpenJTD/rjtd/issues/46). `tr1m-*` were
+made for [rjtd#48](https://github.com/OpenJTD/rjtd/pull/48). In Ichitaro's PDFs of these
+documents, no empty row is added after a paragraph, and a blank paragraph takes one row.
+
+The PDFs embed subsets of the same font as those of the `rb15` documents above
+(YuMincho-Regular, Version 1.92), under the same terms.
+
+## Blank paragraphs (`br1-plain`, `br1-control`)
+
+Both documents have the same text: four lines, `段落一の本文です。` to
+`段落四の本文です。`, and then a small ruled table with paragraphs of full-width spaces
+around it. There is no blank paragraph between the first two lines, one between the second
+and the third, and two between the third and the fourth. The page has 40 characters × 40
+lines and margins of 30 mm (top and bottom), 20 mm (left) and 40 mm (right).
+
+The only setting that differs is the spacing before a paragraph. In `br1-control`, the
+third and the fourth line have 1 mm (2.8 pt) of spacing before them. In the body of
+`/DocumentText`, a record (`0x001c` … `0x001f`) then stands between the blank paragraphs
+and the next line of text. In `br1-plain`, the four lines and the blank paragraphs are
+one stretch of text without a record. The files differ in other streams too: the summary
+streams, `/RelatedDocuments`, the styles and the layout records.
+
+The table shows the distance from one line to the next in Ichitaro's PDF, in points.
+One row is about 16.8 pt.
+
+| Document | No blank paragraph | One blank paragraph | Two blank paragraphs |
+| --- | ---: | ---: | ---: |
+| `br1-plain` | 16.8 | 33.6 | 50.3 |
+| `br1-control` | 16.8 | 36.5 | 53.2 |
+| Rows, in both documents | 1 | 2 | 3 |
+
+In `br1-control`, the second and the third distance include the 2.8 pt of spacing
+before the line.
+
+## Many paragraphs (`pn9b-m30-s1000`)
+
+This document has 136 paragraphs, and none of them is blank. The page settings are those
+of a new document (40 characters × 40 lines, margins of 30 mm). In Ichitaro's PDF, the
+text has 150 lines on four pages: 40, 40, 40 and 30. So no row is added after a
+paragraph.
+
+The document comes from a study of page numbers, so its page numbers start at 1000. The
+Catalog of that study has 51 samples; `pn9b.catalog.json` holds only this one.
+
+## Blank paragraphs next to tables (`tr1m-*`)
+
+These three documents were made by hand, with the steps in
+`samples/native/paragraph-rows/hand-made.md`. `tr1m-base` has five paragraphs,
+`段落一です。` to `段落五です。`, and five small ruled tables between them. There are no, one or
+two blank paragraphs above and below the tables, and one between the third and the fourth
+table. The page settings are those of a new document (40 characters × 40 lines, margins of
+30 mm). The other two documents each have one edit:
+
+| Document | Made from | Edit |
+| --- | --- | --- |
+| `tr1m-base` | a new document | none |
+| `tr1m-less` | `tr1m-base` | the blank paragraph above the first table deleted |
+| `tr1m-cell` | `tr1m-base` | a line break and `右五ろ` added in the right cell of the fifth table |
+
+Each table has two cells side by side. In the body of `/DocumentText`, the first four tables
+have three parts each, and the fifth has five. A part starts with a record of class `0x0010`
+and ends with `0x000e`; in rjtd#48 it is called a table row. Each part takes one row on the
+page: one for the upper rule, one for each line of text, and one for the lower rule.
+
+The table shows the row of each text in Ichitaro's PDF, with the first paragraph as row 1.
+One row is about 16.8 pt.
+
+| Text | `tr1m-base` | `tr1m-less` | `tr1m-cell` |
+| --- | ---: | ---: | ---: |
+| `段落一です。` | 1 | 1 | 1 |
+| `左一`, `右一` | 4 | 3 | 4 |
+| `段落二です。` | 7 | 6 | 7 |
+| `左二`, `右二` | 11 | 10 | 11 |
+| `段落三です。` | 15 | 14 | 15 |
+| `左三`, `右三` | 17 | 16 | 17 |
+| `左四`, `右四` | 21 | 20 | 21 |
+| `段落四です。` | 23 | 22 | 23 |
+| `左五い`, `右五い` | 25 | 24 | 25 |
+| `左五ろ` (and `右五ろ` in `tr1m-cell`) | 26 | 25 | 26 |
+| `左五は` | 27 | 26 | 27 |
+| `段落五です。` | 29 | 28 | 29 |
+
+So a blank paragraph next to a table takes one row: without the one above the first table,
+every later text moves up by one row. The line break inside the cell adds no row. The left
+cell already has text in that line.
+
+`tr1m-less` and `tr1m-cell` were opened and saved again, so they differ from `tr1m-base` in
+other streams too, for example the summary streams and the styles.
+
+## Expected files
+
+The expected files hold the whole body of `/DocumentText` in order, without gaps. A
+script of the contributor, which is not published, read them from the files:
+
+- `text`: a stretch of text. In these documents, each line feed (`0x000a`) outside a table
+  ends a paragraph. It ends a blank paragraph if no text stands before it since the last
+  line feed or the end of a table. In the cells of `tr1m-*`, it ends a line in the cell.
+  This is not a general rule:
+  [RFC 0002](https://github.com/OpenJTD/spec/blob/436a6fd2301373cba8100e9c82e7dd12bb15bdc1/rfc/0002-document-text.md#controls-in-context) says
+  that `0x000a` alone does not define paragraph boundaries.
+- `record`: the bytes from `0x001c` to `0x001f`, with the class and the length in UTF-16
+  units that the record gives.
+- `separator`: a single `0x000e`. In `tr1m-*`, it ends a part of a table.
+
+`verify.py` compares `text` and `raw` with the file, but not `class` and `units`. The
+distances, rows, lines and pages above are read from the PDFs. They are not in the expected
+files.
+
+## Not shown
+
+These documents do not cover:
+
+- blank paragraphs at the start or the end of the text, or at a page boundary
+- other numbers of blank paragraphs than one between two tables
+- tables with more than one row of cells, and text that wraps in a cell
+- a line break in a cell when no cell has text in the next line
+- blank paragraphs next to other records than those of tables and the one for the spacing
+  before a paragraph
+- more than two blank paragraphs in a row, and blank paragraphs with settings of their own
+- other values of the spacing before a paragraph, and spacing after a paragraph
+- vertical text, columns, and other line pitches or font sizes
+- summary version strings other than `2026-8/Pro/Government`, which all six have
+
+## Regenerating the documents
+
+`br1-*` were made with a development build of version 0.62.0 of the generator, and
+`pn9b-m30-s1000` with one of version 0.61.0. The public release 0.62.0 compiles
+these three to the same Recipes, but they have not been regenerated with it. The commands
+in the section on `lb1` to `kl1` above should work for `br1.catalog.json` and
+`pn9b.catalog.json` too; compare the body of `/DocumentText`. `tr1m-*` have no Catalog, only
+the steps in `hand-made.md`.
+<!-- paragraph-rows: end -->
