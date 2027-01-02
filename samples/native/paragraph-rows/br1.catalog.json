@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "openjtd-blank-rows-r1",
+  "samples": [
+    {
+      "id": "br1-plain",
+      "title": "文字の段落の間の空の段落",
+      "purpose": "空の段落 0・1・2 個をはさむ段落の間の行の数を比べる（空きの指定なし）。",
+      "feature": "keisen-table",
+      "testIntent": "comparison",
+      "tags": [
+        "blank-paragraph",
+        "line-pitch"
+      ],
+      "expected": [
+        {
+          "property": "table.rows",
+          "value": 1
+        },
+        {
+          "property": "table.columns",
+          "value": 2
+        }
+      ],
+      "document": {
+        "kind": "keisen-table",
+        "rows": 1,
+        "columns": 2,
+        "lineType": 1,
+        "color": "R0G0B0",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 20,
+          "marginRight": 40,
+          "layoutPriority": "counts"
+        },
+        "leadingParagraphs": [
+          {
+            "text": "段落一の本文です。"
+          },
+          {
+            "text": "段落二の本文です。"
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": "段落三の本文です。"
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": "段落四の本文です。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "br1-control",
+      "title": "文字の段落の間の空の段落",
+      "purpose": "空の段落 0・1・2 個をはさむ段落の間の行の数を比べる（段落三と段落四の前に 1mm の空き）。",
+      "feature": "keisen-table",
+      "testIntent": "comparison",
+      "tags": [
+        "blank-paragraph",
+        "line-pitch"
+      ],
+      "expected": [
+        {
+          "property": "table.rows",
+          "value": 1
+        },
+        {
+          "property": "table.columns",
+          "value": 2
+        }
+      ],
+      "document": {
+        "kind": "keisen-table",
+        "rows": 1,
+        "columns": 2,
+        "lineType": 1,
+        "color": "R0G0B0",
+        "style": {
+          "chars": 40,
+          "lines": 40,
+          "marginTop": 30,
+          "marginBottom": 30,
+          "marginLeft": 20,
+          "marginRight": 40,
+          "layoutPriority": "counts"
+        },
+        "leadingParagraphs": [
+          {
+            "text": "段落一の本文です。"
+          },
+          {
+            "text": "段落二の本文です。"
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": "段落三の本文です。",
+            "spacing": {
+              "unit": "mm",
+              "before": 1,
+              "after": 0
+            }
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": "段落四の本文です。",
+            "spacing": {
+              "unit": "mm",
+              "before": 1,
+              "after": 0
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

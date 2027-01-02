@@ -61,6 +61,18 @@ stay under their provider's terms. The expected observations are read from the s
 bytes, not from an engine; see [REPRODUCE.md](REPRODUCE.md).
 <!-- line-breaking-settings: end -->
 
+<!-- paragraph-rows: begin -->
+`samples/native/paragraph-rows/` holds six native documents saved by Ichitaro 2026,
+each with Ichitaro's own PDF. In these documents, the PDFs show how many rows the
+paragraphs, the blank paragraphs and the rows of ruled tables take. Three are the
+examples in [rjtd#46](https://github.com/OpenJTD/rjtd/issues/46); they were generated
+from two Sample Catalogs, which are in the same folder. The other three were made by hand
+for [rjtd#48](https://github.com/OpenJTD/rjtd/pull/48). The text is self-authored. The
+documents, the Catalogs, the steps, the expected observations and the PDFs are published under Apache-2.0, except the font subsets embedded in the PDFs, which
+stay under their provider's terms. The expected observations are read from the stream
+bytes, not from an engine; see [REPRODUCE.md](REPRODUCE.md).
+<!-- paragraph-rows: end -->
+
 ## Manifest tools
 
 Run from the corpus checkout:

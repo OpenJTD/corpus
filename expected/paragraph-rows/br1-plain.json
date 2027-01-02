@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "input_id": "3cdde8e7-31cd-46c9-9c9d-378c24ba8d54",
+  "input_sha256": "9a87074aa28e0faee82b44f26822ca606c524c12125f4665edd0d2a5b40f2097",
+  "surface": "/DocumentText stream of the native JTD (CFB); byte ranges are relative to that stream",
+  "surface_stream": "/DocumentText",
+  "surface_sha256": "1f7b5c2a2a9f55e0d7d9e6e1e50e7752a7ba879b4f63a5780daeea491e785670",
+  "producer": {
+    "implementation": "the contributor's reader of the stream bytes (see REPRODUCE.md); not an engine"
+  },
+  "evidence": "native authoring by Ichitaro 2026; the places and the bytes are read from the file. What the records mean, and the rows in the PDF, are not part of this file.",
+  "observations": [
+    {
+      "kind": "text",
+      "byte_start": 32,
+      "byte_end": 134,
+      "text": "段落一の本文です。\n段落二の本文です。\n\n段落三の本文です。\n\n\n段落四の本文です。\n　　　　　　　\n"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 134,
+      "byte_end": 188,
+      "raw": "001c0010001b0000008f000f00a000000004001600000014000600160000001400060012000000000089ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 188,
+      "byte_end": 212,
+      "raw": "001c0030000c00000000000400ff0000000c00000030001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 212,
+      "byte_end": 236,
+      "raw": "001c0030000c0000001600a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 236,
+      "byte_end": 238,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 238,
+      "byte_end": 292,
+      "raw": "001c0010001b0000008f000f00a000000004001300000000000600130000000000060013000000000089ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 292,
+      "byte_end": 316,
+      "raw": "001c0030000c00000000000400ff0000000c00000030001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 316,
+      "byte_end": 340,
+      "raw": "001c0030000c00000006000c00ff0000000c00000030001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 340,
+      "byte_end": 364,
+      "raw": "001c0030000c0000000e001400ff0000000c00000030001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 364,
+      "byte_end": 388,
+      "raw": "001c0030000c0000001600a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 388,
+      "byte_end": 390,
+      "raw": "000e"
+    },
+    {
+      "kind": "record",
+      "class": "0x0010",
+      "units": 27,
+      "byte_start": 390,
+      "byte_end": 444,
+      "raw": "001c0010001b0000008f000f00a000000004001500000014000600150000001400060011000000000089ffff0000001b00000010001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 444,
+      "byte_end": 468,
+      "raw": "001c0030000c00000000000400ff0000000c00000030001f"
+    },
+    {
+      "kind": "record",
+      "class": "0x0030",
+      "units": 12,
+      "byte_start": 468,
+      "byte_end": 492,
+      "raw": "001c0030000c0000001600a000ff0000000c00000030001f"
+    },
+    {
+      "kind": "separator",
+      "byte_start": 492,
+      "byte_end": 494,
+      "raw": "000e"
+    },
+    {
+      "kind": "text",
+      "byte_start": 494,
+      "byte_end": 540,
+      "text": "　　　　　　　\n　　　　　　　\n　　　　　　　"
+    }
+  ]
+}
